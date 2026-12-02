@@ -1,3 +1,7 @@
+## Task52/53 — G2-W verified complete
+
+The four writer-only enrollment operations succeeded once and independent policy/identity checks passed. Token-minter role is bound only on the backup-writer service account; bucket gained only its objectCreator binding. No project or application-account grants, recovery/deletion assignment or provider/data operation. [Exact completion](deployment/cloud-run/b1-G2-writer-enrollment-complete-v1.json). G1/G2-W are complete and must not be replayed. PG17 acquisition/Gatekeeper,custody and live backup remain separate approvals.
+
 ## Task52/53 — backup public recipient verified; G2/tools still pending
 
 Owner-created public recipient fingerprint/type/validity and permissions verified; private-key bytes never read. Key creation must not be repeated; encryption/pair match and independent recovery custody not claimed. [Exact result](deployment/cloud-run/b1-owner-public-recipient-verification-v1.json). Next separate decisions: fresh G2 attempt with narrower permission metadata query; PG17 exact download/read-only signature/Gatekeeper checks. No live backup authority.
