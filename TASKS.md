@@ -1,3 +1,7 @@
+## Task52/53 — backup public recipient verified; G2/tools still pending
+
+Owner-created public recipient fingerprint/type/validity and permissions verified; private-key bytes never read. Key creation must not be repeated; encryption/pair match and independent recovery custody not claimed. [Exact result](deployment/cloud-run/b1-owner-public-recipient-verification-v1.json). Next separate decisions: fresh G2 attempt with narrower permission metadata query; PG17 exact download/read-only signature/Gatekeeper checks. No live backup authority.
+
 ## Task52/53 — G2 writer enrollment not started
 
 Authorized G2 preflight stopped on90s read-only project permission-query timeout. No enrollment mutation attempted. Source/owner/IAM/account/role checks passed; remaining preflight and all grants are unexecuted. Narrower metadata-check proposal needs fresh owner authorization before another G2 attempt. [Exact boundary](deployment/cloud-run/b1-G2-writer-preflight-stopped-v1.json). G1 is complete and is not replayed.

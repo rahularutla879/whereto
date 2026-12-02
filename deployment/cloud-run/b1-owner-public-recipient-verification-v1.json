@@ -1,0 +1,80 @@
+{
+  "version": "53-B1-owner-public-recipient-verification-v1",
+  "verifiedUTC": "2026-12-02T16:10:38.145926+00:00",
+  "publicFingerprintSHA256": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+  "fingerprintType": "DER SubjectPublicKeyInfo SHA256",
+  "fingerprintMatchesOwner": true,
+  "publicCertificateSHA256": "cf0c3ed6cf675f10de9fb11f49b3274c56b10c42fbe95ea31d2ab31d279f6cd0",
+  "keyType": "RSA",
+  "bits": 3072,
+  "publicKeyParametersValid": true,
+  "notBeforeUTC": "2026-12-02T16:06:42+00:00",
+  "notAfterUTC": "2036-11-29T16:06:42+00:00",
+  "currentlyValid": true,
+  "selfSignatureVerified": true,
+  "externalCAIdentityCertificationClaimed": false,
+  "files": {
+    "directory": {
+      "mode": "0o700",
+      "ownerMatchesCurrentUser": true,
+      "symlink": false,
+      "extendedACL": false,
+      "contentsRead": false
+    },
+    "publicCertificate": {
+      "mode": "0o600",
+      "ownerMatchesCurrentUser": true,
+      "symlink": false,
+      "extendedACL": false,
+      "contentsRead": true
+    },
+    "privateKeyMetadataOnly": {
+      "mode": "0o600",
+      "ownerMatchesCurrentUser": true,
+      "symlink": false,
+      "extendedACL": false,
+      "contentsRead": false
+    }
+  },
+  "privateKeyOpened": false,
+  "privateKeyEncryptionOrPairMatchVerified": false,
+  "ownerReportsPrivateKeyEncrypted": true,
+  "genuineKeyGenerationByCodex": false,
+  "cloudOperations": 0,
+  "liveBackupAuthorized": false,
+  "opensslBinarySHA256": "da101a01999a93ea6eddfe1392752bce2b5a91a41e4b00e1d9656fc682a1dc85",
+  "baselineCommit": "8595ba2623aabdd930cb2f577b9d0f26dff2117c",
+  "readOnlyScope": "Owner-authorized public-certificate/fingerprint/type/validity/permissions verification; private-file stat/ACL metadata only",
+  "verificationMethod": [
+    "Pinned existing OpenSSL4.1 binary",
+    "x509 public-certificate read and RSA3072 algorithm/size check",
+    "pkey -pubin DER SPKI hash and public-parameter check",
+    "Certificate date window and self-signature validation using the owner-pinned public certificate",
+    "lstat/ls -d ACL metadata; no private-key byte reads"
+  ],
+  "privateKeyPathContentsRead": false,
+  "operatorOrCustodianPermissionsEnrolled": false,
+  "G1AndConsumedScopes": "Preserved, not repeated",
+  "historicalFinancialAndEvaluationEvidence": "Untouched; no original journal/private324-file access or recount",
+  "developmentAttempt": {
+    "firstLocalMethod": "Existing backend Python lacked cryptography; import failed before any certificate/key access",
+    "resolution": "Used already reviewed OpenSSL4.1 public-only commands; no package installation or private-key access"
+  },
+  "nextG2": "Fresh explicit G2 authorization using proposed existing-service-account permission-metadata check and unchanged four enrollment operations, with fresh identity/IAM/bucket conflict checks; no automatic resume. Narrow query not yet live verified.",
+  "nextPG17": "Separate approval for exact reviewed PG17.12 asset download/read-only signing and Gatekeeper inspection, with exact size/hash checks; no installation or application/binary execution.",
+  "notVerified": [
+    "Private-key encryption format or passphrase strength",
+    "Certificate/private-key pair match",
+    "Recovery key-copy/passphrase custody or independent recovery",
+    "PG17 binary signature/Gatekeeper/native compatibility",
+    "G2 custom-role support query or actual grants"
+  ],
+  "checks": {
+    "publicVerification": "PASS",
+    "cloudOperations": 0,
+    "newKeys": 0,
+    "privateKeyByteReads": 0,
+    "liveBackupAuthority": false,
+    "helperSourceSHA256": "7d4adae678189416354f6175d885f1a22c3d7a1dd40c6202a5ee51ab5ac55c0d"
+  }
+}
