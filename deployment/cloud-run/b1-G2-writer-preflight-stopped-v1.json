@@ -1,0 +1,100 @@
+{
+  "version": "53-B1-G2-writer-preflight-stopped-v1",
+  "baselineCommit": "0ce798118c492c61c6ca7d9959721d643eca4c7b",
+  "scope": "53-B1-G2-writer-owner-0ce7981-20261202-v1",
+  "date": "2026-12-02",
+  "state": "STOPPED_BEFORE_ALL_FOUR_MUTATIONS",
+  "G2EnrollmentComplete": false,
+  "mutationCommandAttempts": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "newServiceAccounts": 0,
+  "newCustomRoles": 0,
+  "IAMChanges": 0,
+  "preflightPassed": [
+    "Exact source and owner-only four-command hash match",
+    "20 focused offline tests passed;0failures/errors/skips",
+    "Active account matches approved owner principal hash",
+    "Project active, exact project number, no parent organization",
+    "Project IAM unchanged from reviewed baseline",
+    "No existing writer account; all six application accounts present/enabled",
+    "No current/deleted custom token-minter role ID conflict"
+  ],
+  "preflightFailed": {
+    "command": "gcloud iam list-testable-permissions //cloudresourcemanager.googleapis.com/projects/where-to-512422 --filter=name=iam.serviceAccounts.getAccessToken --format=json",
+    "exception": "TimeoutExpired",
+    "seconds": 90,
+    "commandAttempts": 1,
+    "HTTPStatus": null,
+    "responseCaptured": false,
+    "automaticCommandRetry": false,
+    "noAutomaticResume": true
+  },
+  "notRun": [
+    "Fresh bucket/settings/IAM and API checks following failed permission query",
+    "All four mutations and independent post-enrollment IAM/account/key checks",
+    "Any token mint, upload/download, secret access, SQL/provider operation,financial grant,software acquisition or CloudRun deployment"
+  ],
+  "offlineDiagnostic": {
+    "UTC": "2026-12-02T15:52:07.680572+00:00",
+    "analysisOnly": true,
+    "furtherCloudCalls": 0,
+    "SDKSourceSHA256": "a402fd131e3150ddbc95f16ffffbe400698bdc13f7bd0142be5cda11afe9ed65",
+    "confirmed": "SDK sends fullResourceName and paginates; the name filter is not sent to the service",
+    "notEstablished": "Whether pagination, server/network latency or another transport condition caused this90s timeout; no HTTP response captured",
+    "proposedNextReadOnlyArgs": [
+      "/opt/homebrew/bin/gcloud",
+      "iam",
+      "list-testable-permissions",
+      "//iam.googleapis.com/projects/where-to-512422/serviceAccounts/whereto-frontend@where-to-512422.iam.gserviceaccount.com",
+      "--filter=name=iam.serviceAccounts.getAccessToken",
+      "--format=json"
+    ],
+    "nextQueryNotExecutedOrProvenLive": true,
+    "reasonForNarrowerTarget": "Existing service-account resource class, rather than all testable permissions on the project",
+    "sameTimeoutSeconds": 90,
+    "requiresNewOwnerAuthorization": true
+  },
+  "scopeSecurityReviewedOffline": {
+    "customRoleDefinitionAloneGrantsNothing": true,
+    "plannedBindingOnlyOnBackupWriterAccount": true,
+    "projectWideTokenMinterBinding": false,
+    "otherServiceAccountsTargetedForGrant": false,
+    "includedPermissionOnly": "iam.serviceAccounts.getAccessToken",
+    "actualCreatedRoleOrBindingVerified": false
+  },
+  "privateEvidence": {
+    "directoryRelative": "backend/.local/53-B1-G2-writer-owner-0ce7981-20261202-v1",
+    "permissions": "0700 directory/0600 files; Git ignored",
+    "filesSHA256": {
+      "active-account.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "active-account.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "active-account.stdout": "e161185b7fd38e8d90f0ae8f2266fed6b83f2ae126251b4370e7fd922c2788ca",
+      "ancestors.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "ancestors.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ancestors.stdout": "311926a24a6241959a52b505d787d57f737abda922f9dcc05a73bccbd59ceea5",
+      "commands.json": "f5ed3f04242b4ed78c21d8d957c4f2eb0d38223b37ab2ead5c8e2dfac263f355",
+      "custom-roles.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "custom-roles.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "custom-roles.stdout": "521828c97d92623ea586b4fcbd3cfeaad285949e427e45f09fc59177e4887faf",
+      "offline-diagnostic.json": "dd687209fa866f9c823b3dc034372ffc2e4dcf9196965ae8847639d1e7ec1b15",
+      "preflight-stop.json": "985bd00dc524b195e3a82efa37e83ad5e608221999f82c21423ff4aaf0079717",
+      "preflight.py": "a798bb164e75b2508f0d60bae8ecda1ce9fbf17115eb221a9d38047125a29c0b",
+      "project-iam.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "project-iam.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project-iam.stdout": "5f31bf69c3f89df5c034c84d0d3cadc77a88aaad52427ec8d71398bfb928cdef",
+      "project.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "project.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "project.stdout": "6fd28753204799cac5499d595c6a842989ff2cced2fad5408aaa80eef9066c0a",
+      "scope.json": "efadb12e0cfab8bfcec319a06910b3a934c9762bef15acfa505d32f73227692a",
+      "service-accounts.result.json": "769eeee53ad97740736371b400ef1ad1b664fdb4385e9c1ed5f9cbd49b203457",
+      "service-accounts.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "service-accounts.stdout": "b9000e31479c00918a0ff8fdcb42d860d2c7db2041c68c882ded82afe2fb2e71"
+    }
+  },
+  "preserved": "G1 permanently complete; original journal/ten attempts/accounting/324 files/payloads/consumed scopes/halt unchanged, no new original evidence access",
+  "next": "New owner authorization for a fresh G2 attempt with narrower service-account-scoped permission metadata check and fresh identity/IAM/bucket preflight; same reviewed four mutations. No automatic retry or resumption."
+}
