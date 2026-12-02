@@ -1,0 +1,65 @@
+{
+  "version": "53-B1-owner-key-fictional-test-complete-v1",
+  "date": "2026-12-02",
+  "reviewedCommit": "5953323",
+  "scope": "Exactly one separately owner-authorized foreground Terminal execution; no replay",
+  "ownerReportedFinalResult": "PASS: encrypted key header, public pair match, AES256-GCM/RSA-OAEP round-trip, exact plaintext, tag tamper refusal and wrong-recipient refusal.",
+  "ownerReportedTestDirectory": "/private/tmp/whereto-b1-owner-crypto-zfxit4qn",
+  "preflight": {
+    "scriptSHA256": "47524634a6485e9bfa84c297d0ff54488d3c98a8bf50f48c932b5baca003e0f9",
+    "helperSHA256": "4e379b9485fa54565837ea4ad537446b7a309e6a7abc94fa29a01e4cc5b5836f",
+    "allCurrentSourcePinsMatched": true,
+    "publicRSA3072CertificateFingerprintAndSelfSignature": "PASS",
+    "publicSPKISHA256": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+    "permissions": "directory0700/cert0600/private0600; owner-matched, no symlinks/extendedACL"
+  },
+  "ownerReportedChecks": {
+    "encryptedPrivateKeyHeader": true,
+    "privatePublicPairMatch": true,
+    "authenticatedAES256GCM_RSA_OAEP_SHA256RoundTrip": true,
+    "exactFictionalPlaintext": true,
+    "tamperRejected": true,
+    "wrongRecipientRejected": true,
+    "passphraseEnteredOnlyAtLocalHiddenOpenSSLPrompts": true
+  },
+  "independentReadOnlyChecks": {
+    "fictionalPlaintextExactExpectedMessage": true,
+    "recoveredPlaintextExactlyEqual": true,
+    "derivedPublicSPKIExactlyEqualToCertificateSPKI": true,
+    "publicSPKIMatchesOwnerPinnedFingerprint": true,
+    "tamperedFixtureExactlyOneGCMTagBitMutation": true,
+    "finalStageWrongRecipientPublicCertificatePresent": true,
+    "partialFileAbsentAuthenticatedFilePresent": true,
+    "testDirectory0700Files0600OwnerMatchedNoSymlinks": true,
+    "keyAndCertificateFilesystemIdentitySizeModeOwnerMtimeUnchanged": true,
+    "noExtendedACLAfter": true,
+    "publicCertificateHashUnchanged": true,
+    "scriptAndHelperHashesStillMatch": true
+  },
+  "evidenceLimit": "OpenSSL runtime exits, hidden prompt behavior, and full final PASS are owner-reported; Codex did not observe or rerun private-key operations. Artifact checks corroborate the reported outcome; private-key byte equality is not claimed from stat metadata.",
+  "artifactsSHA256": {
+    "fictional.txt": "72f65a31eba4ff0c8af7062e16d2110ad67857d6f9ec02117fc85375e15def38",
+    "recipient-public.pem": "03e60452d0d142b24441712509bce707157703c38c87a2a9a18699089519f982",
+    "recipient-public.der": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+    "derived-PUBLIC-only.der": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+    "fictional.cms": "f8c04ca78753db7ac3a606f4e5b039e92977a8a72e1f087867d3bc667234049f",
+    "tampered.cms": "36180bf367be0bb4325795ab401421dce6f11ca1fc53903c69441538729cdff7",
+    "recovered.authenticated.txt": "72f65a31eba4ff0c8af7062e16d2110ad67857d6f9ec02117fc85375e15def38",
+    "FICTIONAL-wrong-cert.pem": "c6ed5d2a78a9156c5ee926eee18d71d61c9bdd2ca971f1f9075dad2e25b4cd0a"
+  },
+  "boundaries": {
+    "privateKeyByteReadsByCodex": 0,
+    "privateKeyOperationsRerunByCodex": 0,
+    "privateKeyCopiedOrExportedByCodex": false,
+    "passphraseRequestedDisplayedLoggedPersistedTransmittedByCodex": false,
+    "cloudOperations": 0,
+    "databaseConnectionsBackupsRestores": 0,
+    "GCSUploads": 0,
+    "IAMMutations": 0,
+    "financialGrants": 0,
+    "automaticRetryOrCleanup": false,
+    "historicalEvidenceAndAccounting": "preserved"
+  },
+  "remaining": "Recovery-key/passphrase custody, independent recovery operator/off-project trusted ciphertext+hash receipt, and separately reviewed current bounded B1 export/upload/download/decrypt/isolated restore scope remain pending; this authorization is consumed and must not be replayed.",
+  "handbook": "Evidence-only checkpoint; no implementation, architecture or testing strategy change;20chapters unchanged."
+}

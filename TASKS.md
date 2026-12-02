@@ -1,3 +1,7 @@
+## Task52/53 — owner key test PASS reported and corroborated
+
+Single approved owner-interactive fictional test reported PASS for encrypted-key pair, AES256-GCM round-trip/exact bytes and tamper/wrong-recipient refusal. Read-only public/fictional artifact checks and unchanged key metadata corroborate; private-key bytes/passphrase were never read by Codex and no key operation was rerun. [Recorded outcome/limits](deployment/cloud-run/b1-owner-key-fictional-test-complete-v1.json). Test authority consumed. Custody, named recovery operator, trusted off-project ciphertext/hash receipt and current bounded B1 export/upload/isolated restore approval remain pending; no real backup/cloud authority.
+
 ## Task52/53 — final local backup checks; genuine key use remains pending
 
 Installed PG17.12 tools pass absolute-path version/help and hash checks; public RSA3072 recipient/permissions pass.11focused tests pass using fictional keys only. Saved G1/G2 evidence matches; no cloud refresh/replay. Owner-only encrypted-key pair/AES256-GCM test is prepared but not run with the genuine key; separate exact approval is required. Recovery/passphrase custody, independent recovery operator, trusted off-project ciphertext/receipt copy and reviewed current bounded B1 export/upload/restore scope remain owner decisions. [Exact status and proposal](docs/task53-b1-final-nonproduction.md). No live backup authority; do not reinstall tools or recreate keys/accounts.
