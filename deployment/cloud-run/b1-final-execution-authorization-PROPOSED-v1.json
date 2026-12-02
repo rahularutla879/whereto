@@ -1,0 +1,208 @@
+{
+  "version": "53-B1-final-execution-authorization-PROPOSED-v1",
+  "preparedFromCommit": "2273c106d8314e4b771752093a9285e85bf333b7",
+  "executionAuthorized": false,
+  "executionReady": false,
+  "purpose": "One real encrypted application-only backup, independent GCS retrieval and isolated recovery; preparation only",
+  "parentB1": {
+    "file": "deployment/cloud-run/b1-application-backup-PROPOSED-v2.json",
+    "sha256": "c4f11f827846a352fa03dfd629d54c55433deb3cdc11ec5acacf42c2f0be0553",
+    "preservedUnchanged": true
+  },
+  "prerequisiteEvidenceSHA256": {
+    "deployment/cloud-run/b1-gcs-G1-verification-complete-v1.json": "18acfb60c00a7bd693ee2abd7f547974214888ada37f6349340f4c1785666cf9",
+    "deployment/cloud-run/b1-G2-writer-enrollment-complete-v1.json": "b52d00e02bab3d3f3f0cb34c9c9be0b370a7b610c5238b121599ed7300ccfe3c",
+    "deployment/cloud-run/b1-final-nonproduction-verification-v1.json": "68cb704e84fdd40d6abf482cd8ea36d01502acd8ea81981168acb65867a46950",
+    "deployment/cloud-run/b1-owner-key-fictional-test-complete-v1.json": "c3248cf6bb15ed01684b21756e0e5eacc84d47b70eba3663cd7184e3f430dfd8",
+    "deployment/cloud-run/supabase-free-preflight-result-v1.json": "189cc5244a5da9a4913c8d5b8c16ede14919172bc40c6d17965807e155f13d18"
+  },
+  "currentImplementationSHA256": {
+    "backend/dev_start.py": "672c9f4f4f5deedc0ed4b97989cdeda3e3d5768f65d09f6405f63edcc7449b27",
+    "backend/migrations/0001_initial_planning.sql": "216804e812b475ddf4614a9e8632150a5d5b901ef3c55309f62d76c3c577410e",
+    "backend/migrations/0002_private_saved_plans.sql": "07bbc4289493ac122afdad288f73a0e61019915ae287cacfe7fe7db66a08028f",
+    "backend/persistence_setup.py": "30b3d7f4dac5cb25ce9d62caf90298bcf0689895c63b4003d908ec533da1b4b7",
+    "deployment/b1_gcs.py": "30d23a182a9841cb5bbda9392ff3ae2569f7e6a7875f9c69e3d6ab96216aa8f4",
+    "deployment/b1_gcs_writer.py": "9d2adc8fadf86a75ab425c3a25da1bbc5763f4cb7bda4910deb0a276679ce253",
+    "deployment/b1_pipeline.py": "d4e59989e6d638070251058f6a708d1bc3c083207b0321b9cd0c2733f17e858d",
+    "deployment/check_b1_fixture.py": "8df6e786bf771daac927edf4f2764aae4ee48d1b9804b54f6d21914127594f9d",
+    "deployment/check_b1_gcs_fixture.py": "ee1960b8b044a21b1a5e8b1e7f071da82f15638951deec7d346d8e60edb74f1e",
+    "deployment/sql/b1-application-baseline-readonly-v2.sql": "87605bd924580fbc4b2b87f0258e135b855701960b483bd4daf167af6cc5ee4c",
+    "deployment/sql/b1-fixture-roles-v1.sql": "45ce5123223c51f77a5fb680e4a6255557171618f2b695744a16cb608df0dd25",
+    "deployment/test_b1_gcs.py": "1134af5689bb4e33e1c926be9819be1b4ee57ba0af21789bda2c6973f28ff8fe",
+    "deployment/test_b1_pipeline.py": "b2983c36e7197363b1636564b92240a661b0a7008b4b3978bf66ff8a7435e123",
+    "deployment/test_b1_prerequisites.py": "9e0cb3b00942051dac6695d1da2201b0ec9efd1d3a51e4c924e777f262b9d27a",
+    "docs/task53-b1-application-backup.md": "63b40f9a27480dc9d76cc7faf0d44741db480b786fbdf1e47198fedd23523bd4",
+    "docs/task53-b1-owner-prerequisites.md": "1e7dceb7e53a5000670032c526bdd8f9affd12d919b4e8a7504b97e2e907b69d",
+    "private_runtime/connections.py": "53e8b1f6e366a0006bb100b88859f758fe28c5d18706b97d2ce8b24559c79af7"
+  },
+  "sourceIdentityReview": {
+    "changesSince2273c10": [],
+    "changesSinceFinalPrerequisiteReview": [],
+    "historicalV2Mismatches": {
+      "deployment/check_b1_fixture.py": "optional fictional transfer seam and application.dump.cms filename",
+      "docs/task53-b1-application-backup.md": "iCloud superseded by GCS",
+      "docs/task53-b1-owner-prerequisites.md": "GCS actions and download/install separation"
+    },
+    "unchangedCriticalV2Pins": [
+      "deployment/b1_pipeline.py",
+      "deployment/sql/b1-application-baseline-readonly-v2.sql",
+      "deployment/sql/b1-fixture-roles-v1.sql",
+      "backend/migrations/0001_initial_planning.sql",
+      "backend/migrations/0002_private_saved_plans.sql"
+    ],
+    "oldPinsRewritten": false
+  },
+  "ownerEnrollmentRequired": {
+    "keyCustodianPrivateReference": null,
+    "encryptedKeyRecoveryCopyOutsideThisMacAndGCPConfirmed": false,
+    "separatePassphraseRecoveryMethodPrivateReference": null,
+    "recoveryReaderPrivatePrincipalReference": null,
+    "recoveryReaderExistingPermissionsVerified": false,
+    "offProjectCiphertextDirectoryPrivateReference": null,
+    "trustedReceiptSeparateCustodyPrivateReference": null,
+    "quietSourceWindowConfirmed": false,
+    "transferStorageBudgetApproval": null
+  },
+  "coordinatorEnrollmentRequired": {
+    "file": null,
+    "sha256": null,
+    "protectedSourceOperatorConfigAndLoaderEnrollmentReference": null,
+    "exactLocalRestoreSocketAndCleanupPaths": null,
+    "oneGenerationObjectNames": null,
+    "offlineAcceptanceEvidence": null,
+    "reason": "Reviewed stream primitive and transfer/receipt builders exist; they are not an enrolled once-only live backup coordinator. Do not execute parent documents as a shell batch.",
+    "mustEnforce": [
+      "durable consumed intent; no retries/resume after uncertainty",
+      "single selected direct IPv6 target and TLS verify-full identity on each source session",
+      "validate encrypted baseline facts privately before starting dump; reject any non-approved dependency/schema object",
+      "one shared monotonic60s source/export deadline across at most3 sessions, not60s per helper call",
+      "four-object aggregate64MiB admission, not just per-artifact helper limit",
+      "one-time create-only uploads and exact returned-generation downloads with SDK retries disabled",
+      "current bounded bucket/IAM/capacity checks without replaying G1/G2 enrollment",
+      "no source credentials/env available to local restore; exclusive new FileVault temporary paths and Unix sockets only",
+      "authenticate all downloaded plaintext completely before archive inspection/restore; no auto key loading",
+      "exact source-before/source-after/restore comparisons and off-project receipt/ciphertext delivery proof",
+      "stop exact task-created cluster only; cleanup only enrolled exact paths; no pruning"
+    ]
+  },
+  "source": {
+    "database": "postgres",
+    "operatorRole": "postgres under existing protected operator configuration; never P1 restricted-role fallback",
+    "directHostSHA256": "72a140127a6601b143222466b23e60eaf3d95293a64bb1737e34662536576b51",
+    "port": 5432,
+    "IPv6Required": true,
+    "TLS": "verify-full with pinned existing CA and DNS hostname; selected hostaddrIPv6; refuse identity/family mismatch",
+    "maximumSessions": 3,
+    "sharedTotalSeconds": 60,
+    "connectTimeoutSeconds": 2,
+    "initialDumpLockWaitMS": 250,
+    "baselineStatementTimeoutMS": 1500,
+    "applicationLockTimeoutMS": 250,
+    "pgDumpOwnTimeoutExceptionRequiresExplicitApproval": true,
+    "sourceWritesDDLOrGrants": false,
+    "retries": 0,
+    "fallbacks": 0,
+    "schema": "whereto",
+    "tables": [
+      "generated_itineraries",
+      "itinerary_stops",
+      "plan_constraints",
+      "plans",
+      "schema_migrations",
+      "source_metadata"
+    ],
+    "dependencies": "reviewed whereto and pg_catalog only; no implicit extension installation; public.rls_auto_enable excluded and any dependency stops",
+    "comparisonRequirements": [
+      "Exact6 table counts and deterministic SHA256 content digests",
+      "Schema/columns/indexes/constraints/triggers/default ACL/RLS policy fingerprints and owners/grants",
+      "Exact restricted role flags; source credential passwords excluded and platform membership graph explicitly out of fixture scope",
+      "All6 forced RLS; uncredentialed runtime sees no saved-plan rows",
+      "Zero sequence count must remain zero; changes stop scope",
+      "No unknown external dependency or implicit extension installation",
+      "Source before/after agreement under quiet window",
+      "Pinned ciphertext hashes, authenticated decryption, independent off-site recovery",
+      "No actual financial/witness reset or correlated restore"
+    ]
+  },
+  "publicRecipient": {
+    "SPKISHA256": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+    "certificateSHA256": "cf0c3ed6cf675f10de9fb11f49b3274c56b10c42fbe95ea31d2ab31d279f6cd0",
+    "mode": "CMS AES256-GCM / RSA-OAEP SHA256 / MGF1-SHA256",
+    "genuineKeyTest": "consumed, passed per2273c10; do not repeat",
+    "privateKeyUse": "only separately approved owner foreground interactive decryption in real B1 recovery; no agent/background private-key loader",
+    "maximumRealBackupInteractivePrivateKeyLoads": 4
+  },
+  "tools": {
+    "bin": "/Applications/Postgres.app/Contents/Versions/17/bin",
+    "installedVersion": "17.12",
+    "executableSHA256": {
+      "psql": "cec3563d08642a13913f14e91100513deaceec74810ff961d64fd35a6f90bfd5",
+      "pg_dump": "16ac7165b683c032257e1e3c3ccbc75570b5121858b8616a92e47016cb1e784e",
+      "pg_restore": "6142d65838094bc38ccb6b4049fd0f99d770c0842851dc66b9cc796bf54778cb",
+      "initdb": "565a3487058b12e0807f154db64fc44605d7d50c4ff9bb46ece1d20a9e8b3966",
+      "pg_ctl": "604597006cf332e95dee31331bb7af82c060e7358ad3f9c0f1dfb9dcb5383adb",
+      "postgres": "137398f5d63f099264c66ff0b930509759dd3083e06fe5ab8ebfe412c0c2553d"
+    },
+    "opensslSHA256": "da101a01999a93ea6eddfe1392752bce2b5a91a41e4b00e1d9656fc682a1dc85",
+    "noReinstallPATHOrHomebrewChange": true
+  },
+  "storage": {
+    "project": "where-to-512422",
+    "bucket": "where-to-512422-b1-backups-us-east4",
+    "writer": "whereto-backup-writer@where-to-512422.iam.gserviceaccount.com",
+    "writerUniqueId": "117686501656341931271",
+    "writerOperatorPrincipalSHA256": "5fc5a2a624174781620bd545f290c505bbfe68cd955c55646c572672fb714897",
+    "files": [
+      "before.json.cms",
+      "application.dump.cms",
+      "after.json.cms",
+      "receipt.json.cms"
+    ],
+    "exactlyFourCiphertextObjects": true,
+    "maximumCombinedBytes": 67108864,
+    "createPrecondition": "ifGenerationMatch=0",
+    "maximumUploadAttempts": 4,
+    "maximumDownloadAttempts": 4,
+    "download": "separate named reader with verified preexisting authority; one independent exact server-generation download per object; SHA256 vs trusted local receipt",
+    "trustedReceipt": "External trusted manifest pins all4 ciphertext SHA256/size/server-generations, plus source/tools/public recipient. The encrypted receipt object itself need not contain its own hash; the final external trusted manifest hashes that ciphertext too. No fifth uploaded object.",
+    "offProjectRequirement": "retain independently verified ciphertext bytes plus trusted receipt outside this GCP project under named custody; same-project GCS is not independent recovery",
+    "existingLimits": {
+      "liveBytes": 314572800,
+      "totalBytesIncludingSoftDeleted": 629145600,
+      "generations": 4,
+      "newGenerationsPerMonth": 8
+    },
+    "SDKPerProcessRetries": 0,
+    "newIAMResourcesAPIsOrKeys": false,
+    "deletionOrOverwrite": false,
+    "budget": "Proposed USD1 one-time/USD1 per month gross backup allowance needs owner approval for transfer/retention; G1-only approval is not assumed to cover transfers. This is not a provider hard cap."
+  },
+  "restore": {
+    "ownerInteractiveDecryptDownloadedFourObjects": true,
+    "authenticateBeforeAnyRestore": true,
+    "noPlaintextSourceDumpFile": true,
+    "temporaryAuthenticatedPlaintextOnlyAfterOwnerApproval": true,
+    "freshFileVaultProtectedDirectory": true,
+    "matchingMajor": 17,
+    "unixSocketOnly": true,
+    "noGUIOrPersistentService": true,
+    "approvedSourceLocaleEncodingProviderOrStop": true,
+    "database": "whereto_b1_verify",
+    "noExistingDatabaseTarget": true,
+    "inspectArchiveAndValidateExactScopeBeforeRestore": true,
+    "stopOnUnknownDependenciesWarningsOrBaselineDrift": true,
+    "existingRoleSQL": "deployment/sql/b1-fixture-roles-v1.sql",
+    "sourceCredentialPasswordsOrManagedAdminMembershipRestoration": false
+  },
+  "notAuthorizedByThisPreparation": [
+    "any private-key read or decryption",
+    "source connections/live data export",
+    "GCS token mint/list/upload/download",
+    "database initialization/start/restore",
+    "IAM/cloud resource changes",
+    "N1v6/N2/private CloudRun deployment",
+    "providers/financial grants",
+    "repeating consumed key test or G1/G2"
+  ],
+  "smallestNextStep": "Owner supplies custody/off-project/read-access choices; finish and offline-test the bounded coordinator using pinned helpers, privately enroll exact paths/operator, then owner approves its final script+manifest hashes once. No execution from this incomplete proposal."
+}

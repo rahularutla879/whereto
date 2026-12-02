@@ -1,3 +1,7 @@
+## Task52/53 — one-B1 final approval proposal, not execution-ready
+
+[Current source-bound scope and exact owner actions](docs/task53-b1-execution-authorization.md) preserve completed G1/G2/tools/key tests. Owner must select genuine custody/off-project copy and a distinct verified reader; approve any missing read grant separately. Codex still needs to assemble/offline-test and hash the once-only coordinator around reviewed helpers and enroll exact paths/private operator inputs before final execution approval. No code drift since2273c10; old3B1v2 pin differences documented rather than rewritten. No private key,live data,transfer,restore or cloud access in this preparation.
+
 ## Task52/53 — owner key test PASS reported and corroborated
 
 Single approved owner-interactive fictional test reported PASS for encrypted-key pair, AES256-GCM round-trip/exact bytes and tamper/wrong-recipient refusal. Read-only public/fictional artifact checks and unchanged key metadata corroborate; private-key bytes/passphrase were never read by Codex and no key operation was rerun. [Recorded outcome/limits](deployment/cloud-run/b1-owner-key-fictional-test-complete-v1.json). Test authority consumed. Custody, named recovery operator, trusted off-project ciphertext/hash receipt and current bounded B1 export/upload/isolated restore approval remain pending; no real backup/cloud authority.
