@@ -1,3 +1,7 @@
+## Owner-only B1 cryptographic prerequisite
+
+`deployment/b1_owner_crypto_test_PROPOSED.sh` is a separately approved owner-foreground Terminal procedure, outside all runtime/backup execution paths. It uses the existing OpenSSL binary for public-pair derivation and fictional CMS authentication checks; Python never reads a genuine private key. `b1_owner_tag_fixture.py` only locates/mutates the tag of a small definite-DER fictional envelope. It is not a general CMS parser or production backup validator. No live exporter, key loader, network client or new application dependency is added. [Verified boundary and pending owner choices](docs/task53-b1-final-nonproduction.md).
+
 ## Finite network/storage enrollment projection
 
 `deployment/network_storage.py` reuses existing owner proof, published OCI receipts and compiler networking commands without changing the runtime/source cohort. It binds observed workload subjects and produces review-only N1/N2 batches; no cloud executor, migration engine, grant or secret loader is added. Hosted SQL/Redis ports and six-role topology remain unchanged. [Concrete enrollment boundary](docs/task53-network-storage-enrollment.md).

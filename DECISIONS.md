@@ -1,3 +1,7 @@
+## 2026-12-02 — owner supervises genuine backup-key tests separately
+
+Verify installed PG17 tools with version/help only and the public recipient without reading private-key bytes. Rehearse CMS authentication using disposable fictional keys; require separate exact owner approval and foreground interactive OpenSSL prompts for the genuine encrypted key. Public SPKI derivation is permitted only inside that later owner-run test; never export the private key or transport a genuine passphrase through Codex. Keep original B1v2 pins despite three attributable fixture/docs differences, and bind current inputs in a separate review record before any live enrollment. [Procedure and evidence](docs/task53-b1-final-nonproduction.md). No backup/cloud/financial authority follows.
+
 ## 2026-11-26 — stage backup writer separately from recovery/deletion
 
 Preserve original all-three-principal G2 and G1 evidence. A separate source-pinned G2-W renderer emits only one writer SA, one getAccessToken-only custom role and two narrow bindings, with exact policy-delta checks preserving the observed G1 convenience bindings. No fake recovery/deletion identities, runtime-SA grants or apply method. The saved project owner is proposed as writer operator; approval/fresh G2 conflict checks remain required. PG17 download/read-only signing inspection is separate from install/use; genuine RSA3072 key creation remains owner-manual. [Exact boundaries](docs/task53-b1-writer-tools-key.md).

@@ -1,0 +1,199 @@
+{
+  "privateKeyByteReads": 0,
+  "cloudOperations": 0,
+  "databaseConnections": 0,
+  "privateKeyTestExecuted": false,
+  "tools": {
+    "psql": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/psql",
+      "version": "psql (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "cec3563d08642a13913f14e91100513deaceec74810ff961d64fd35a6f90bfd5",
+      "versionAndHelpExit": 0
+    },
+    "pg_dump": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/pg_dump",
+      "version": "pg_dump (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "16ac7165b683c032257e1e3c3ccbc75570b5121858b8616a92e47016cb1e784e",
+      "versionAndHelpExit": 0
+    },
+    "pg_restore": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/pg_restore",
+      "version": "pg_restore (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "6142d65838094bc38ccb6b4049fd0f99d770c0842851dc66b9cc796bf54778cb",
+      "versionAndHelpExit": 0
+    },
+    "initdb": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/initdb",
+      "version": "initdb (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "565a3487058b12e0807f154db64fc44605d7d50c4ff9bb46ece1d20a9e8b3966",
+      "versionAndHelpExit": 0
+    },
+    "pg_ctl": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/pg_ctl",
+      "version": "pg_ctl (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "604597006cf332e95dee31331bb7af82c060e7358ad3f9c0f1dfb9dcb5383adb",
+      "versionAndHelpExit": 0
+    },
+    "postgres": {
+      "path": "/Applications/Postgres.app/Contents/Versions/17/bin/postgres",
+      "version": "postgres (PostgreSQL) 17.12 (Postgres.app)",
+      "sha256": "137398f5d63f099264c66ff0b930509759dd3083e06fe5ab8ebfe412c0c2553d",
+      "versionAndHelpExit": 0
+    }
+  },
+  "certificate": {
+    "publicSPKISHA256": "41cf0205ea42cbbb4d781245f69dc88eb8e58fd47af2b7da0729c272f67683f1",
+    "publicCertificateSHA256": "cf0c3ed6cf675f10de9fb11f49b3274c56b10c42fbe95ea31d2ab31d279f6cd0",
+    "RSA": 3072,
+    "publicParametersAndSelfSignature": "passed",
+    "validity": "current certificate verifies",
+    "directoryMode": "0700",
+    "certificateMode": "0600",
+    "privateKeyModeMetadataOnly": "0600",
+    "ownerMatches": true,
+    "symlinks": false,
+    "extendedACL": false,
+    "opensslSHA256": "da101a01999a93ea6eddfe1392752bce2b5a91a41e4b00e1d9656fc682a1dc85"
+  },
+  "savedEvidence": {
+    "b1-gcs-G1-verification-complete-v1.json": {
+      "pinnedPrivateFilesVerified": 6,
+      "sha256": "18acfb60c00a7bd693ee2abd7f547974214888ada37f6349340f4c1785666cf9"
+    },
+    "b1-G2-writer-enrollment-complete-v1.json": {
+      "pinnedPrivateFilesVerified": 88,
+      "sha256": "b52d00e02bab3d3f3f0cb34c9c9be0b370a7b610c5238b121599ed7300ccfe3c"
+    },
+    "B1v2": {
+      "executionAuthorized": false,
+      "scopeSHA256": "c4f11f827846a352fa03dfd629d54c55433deb3cdc11ec5acacf42c2f0be0553",
+      "historicalPinnedFileDifferences": [
+        "deployment/check_b1_fixture.py",
+        "docs/task53-b1-application-backup.md",
+        "docs/task53-b1-owner-prerequisites.md"
+      ],
+      "totalSeconds": 60,
+      "maxSourceSessions": 3,
+      "maxBytes": 67108864
+    }
+  },
+  "version": "53-B1-final-nonproduction-verification-v1",
+  "date": "2026-12-02",
+  "baselineCommit": "668255214b3d0686ca1d748472b2563f6b63fa03",
+  "purpose": "Non-production verification and proposed owner-only fictional private-key test; no genuine private-key test executed",
+  "priorCopyOnlyInstall": {
+    "application": "Postgres.app2.9.7 build394",
+    "destination": "/Applications/Postgres.app",
+    "executionsThisTask": 0,
+    "sourceDMGSHA256": "e1f45cf63f2dfc4120e9ef3caae7ffe70dade56d54b9f0e00235dce347f847c9",
+    "priorFileIntegrityEntries": 6604,
+    "priorFileIntegrityRegularFiles": 5342,
+    "priorSignatureAndNotarizedGatekeeper": "PASS; preserved installation evidence; not repeated here"
+  },
+  "toolCompatibility": {
+    "sourceVersion": "17.11 from consumed P1, not freshly queried",
+    "clientVersion": "17.12",
+    "sameMajor": 17,
+    "method": "PostgreSQL17 pg_dump documentation and minor-version policy; no live connection or restore",
+    "nativeLocaleTLSAndRestoreVerified": false
+  },
+  "ownerTest": {
+    "script": "deployment/b1_owner_crypto_test_PROPOSED.sh",
+    "genuineKeyExecutionAuthorized": false,
+    "genuineKeyExecutionPerformed": false,
+    "genuineEncryptedKeyHeaderVerified": false,
+    "genuinePairMatchVerified": false,
+    "ownerForegroundTerminalRequired": true,
+    "interactiveGenuinePrivateKeyLoadsProposed": 3,
+    "ownerPassphraseCollectedLoggedStored": false,
+    "privateKeyExportOrCopy": false,
+    "plaintext": "fixed fictional message only",
+    "encryption": "CMS AES256-GCM / RSA-OAEP SHA256 / MGF1-SHA256",
+    "encoding": "small definite DER fixture; original production streaming proposal unchanged",
+    "testDirectory": "new0700 /private/tmp directory;0600 artifacts; no automatic cleanup",
+    "wrongRecipient": "separate disposable fictional RSA3072 key/certificate, never owner recovery key",
+    "expectedCryptoRefusalExit": 4
+  },
+  "tests": {
+    "passed": 11,
+    "failures": 0,
+    "errors": 0,
+    "newSyntheticTests": 8,
+    "existingPrerequisiteGuards": 3,
+    "command": "backend/.venv/bin/python -B -m unittest deployment.test_b1_owner_crypto deployment.test_b1_prerequisites -v",
+    "shellSyntax": "PASS: /bin/bash -n deployment/b1_owner_crypto_test_PROPOSED.sh",
+    "realOpenSSLRehearsal": [
+      "exact binary plaintext roundtrip",
+      "one-bit auth-tag mutation still parses and decrypt fails exit4",
+      "wrong-recipient decrypt fails exit4",
+      "public pair equality/mismatch",
+      "encrypted fictional PKCS8 public pair derivation"
+    ],
+    "guardTest": "no approval/non-TTY each exit78 before owner-key access",
+    "notTested": [
+      "genuine private key bytes/encryption/pair/passphrase",
+      "owner interactive passphrase entry",
+      "native database/locale/source TLS/dump/restore",
+      "current cloud state or upload/download",
+      "browser/application/runtime behavior"
+    ]
+  },
+  "historicalB1Differences": {
+    "pinnedContentLocatedAtCommit": "d995be06b881572b939d4c6952f8a5e17f455644",
+    "deployment/check_b1_fixture.py": "optional fictional transfer seam, ciphertext filename application.dump.cms",
+    "docs/task53-b1-application-backup.md": "superseded iCloud destination replaced by GCS",
+    "docs/task53-b1-owner-prerequisites.md": "GCS owner actions and separate download/installation authority",
+    "originalPinsModified": false,
+    "liveExecutionBlockedUntilCurrentSourceEnrollment": true
+  },
+  "currentReviewedFilesSHA256": {
+    "backend/dev_start.py": "672c9f4f4f5deedc0ed4b97989cdeda3e3d5768f65d09f6405f63edcc7449b27",
+    "backend/migrations/0001_initial_planning.sql": "216804e812b475ddf4614a9e8632150a5d5b901ef3c55309f62d76c3c577410e",
+    "backend/migrations/0002_private_saved_plans.sql": "07bbc4289493ac122afdad288f73a0e61019915ae287cacfe7fe7db66a08028f",
+    "deployment/b1_owner_crypto_test_PROPOSED.sh": "47524634a6485e9bfa84c297d0ff54488d3c98a8bf50f48c932b5baca003e0f9",
+    "deployment/b1_owner_tag_fixture.py": "4e379b9485fa54565837ea4ad537446b7a309e6a7abc94fa29a01e4cc5b5836f",
+    "deployment/b1_pipeline.py": "d4e59989e6d638070251058f6a708d1bc3c083207b0321b9cd0c2733f17e858d",
+    "deployment/check_b1_fixture.py": "8df6e786bf771daac927edf4f2764aae4ee48d1b9804b54f6d21914127594f9d",
+    "deployment/sql/b1-application-baseline-readonly-v2.sql": "87605bd924580fbc4b2b87f0258e135b855701960b483bd4daf167af6cc5ee4c",
+    "deployment/sql/b1-fixture-roles-v1.sql": "45ce5123223c51f77a5fb680e4a6255557171618f2b695744a16cb608df0dd25",
+    "deployment/test_b1_owner_crypto.py": "f47dc29a43f9ae013b976f5d26e46ac9382dedf1e27768a46f64cd97e2d8b4dc",
+    "deployment/test_b1_pipeline.py": "b2983c36e7197363b1636564b92240a661b0a7008b4b3978bf66ff8a7435e123",
+    "docs/task53-b1-application-backup.md": "63b40f9a27480dc9d76cc7faf0d44741db480b786fbdf1e47198fedd23523bd4",
+    "docs/task53-b1-final-nonproduction.md": "27409e70da8a8fba9c4de338090c783aa44ccd0f6388f9a77c3352e65684afe6",
+    "docs/task53-b1-owner-prerequisites.md": "1e7dceb7e53a5000670032c526bdd8f9affd12d919b4e8a7504b97e2e907b69d"
+  },
+  "remainingOwnerChoices": [
+    "Separate exact owner-run fictional key-test approval and PASS",
+    "Encrypted key/passphrase recovery custody reference and procedure",
+    "Named read-only recovery operator and separately approved access scope",
+    "Trusted independently verified off-project ciphertext and generation/size/SHA256 receipt copy",
+    "Current enrolled source/operator/recipient-bound one-B1 export/upload/download/owner decrypt/disposable restore/cleanup authorization"
+  ],
+  "boundaries": {
+    "genuinePrivateKeyByteReads": 0,
+    "cloudOperations": 0,
+    "writerTokenRequests": 0,
+    "databaseConnections": 0,
+    "liveBackups": 0,
+    "uploadsDownloads": 0,
+    "G1G2Replayed": false,
+    "N1v6N2Executed": false,
+    "providersOrFinancialGrants": 0,
+    "persistentClusterOrServiceStarted": false,
+    "historicalEvidenceAccountingAndHalt": "preserved"
+  },
+  "handbook": {
+    "chapterCount": 20,
+    "reviewed": [
+      "12",
+      "14",
+      "18"
+    ],
+    "updated": [
+      "12",
+      "18"
+    ],
+    "chapter14": "reviewed; existing runtime/financial security text unaffected",
+    "runtimeArchitectureOrDependencyChange": false
+  }
+}

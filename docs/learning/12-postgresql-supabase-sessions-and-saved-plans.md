@@ -1,5 +1,9 @@
 # 12 — PostgreSQL Supabase Sessions and Saved Plans
 
+## Current local B1 prerequisite boundary
+
+The [final non-production checks](../task53-b1-final-nonproduction.md) verified installed absolute-path PG17.12 tool hashes and version/help commands; no server was started or database contacted. Major17 tools support the observed17.11 source in version terms, while actual TLS/locale/export/recovery remains untested. The public RSA3072 recipient is verified; private-key encryption/pair match and custody are still pending. The proposed owner-only Terminal test requires separate approval and hidden local OpenSSL passphrase prompts. Fictional encrypted-key/round-trip/tamper/wrong-recipient tests passed; a synthetic-key pass is not owner-key acceptance. Never stream failed or unauthenticated decryption into restore. Older absent-tool statements below describe earlier checkpoints. Original B1v2 pins are preserved; future execution must bind current reviewed inputs.
+
 ## B1 destination seam: ciphertext only, exact recovery proof
 
 The owner replaced iCloud with a [proposed private GCS destination](../task53-b1-gcs-backups.md). Existing export/crypto/source-before-after/forced-RLS comparators are unchanged. `check_b1_fixture.main(transfer=...)` permits a fictional destination roundtrip before real isolated PG17 restore; it is not a production upload hook. `check_b1_gcs_fixture` checks object generation and downloaded SHA256 against the trusted B1 receipt, then reuses authenticated decryption and exact six-table recovery. In-memory GCS success does not verify actual IAM, network upload or cloud recovery. No genuine data/key was used. Existing60s export and1500/250ms app deadlines remain.

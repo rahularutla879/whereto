@@ -1,3 +1,7 @@
+## Task52/53 — final local backup checks; genuine key use remains pending
+
+Installed PG17.12 tools pass absolute-path version/help and hash checks; public RSA3072 recipient/permissions pass.11focused tests pass using fictional keys only. Saved G1/G2 evidence matches; no cloud refresh/replay. Owner-only encrypted-key pair/AES256-GCM test is prepared but not run with the genuine key; separate exact approval is required. Recovery/passphrase custody, independent recovery operator, trusted off-project ciphertext/receipt copy and reviewed current bounded B1 export/upload/restore scope remain owner decisions. [Exact status and proposal](docs/task53-b1-final-nonproduction.md). No live backup authority; do not reinstall tools or recreate keys/accounts.
+
 ## Task52/53 — G2-W verified complete
 
 The four writer-only enrollment operations succeeded once and independent policy/identity checks passed. Token-minter role is bound only on the backup-writer service account; bucket gained only its objectCreator binding. No project or application-account grants, recovery/deletion assignment or provider/data operation. [Exact completion](deployment/cloud-run/b1-G2-writer-enrollment-complete-v1.json). G1/G2-W are complete and must not be replayed. PG17 acquisition/Gatekeeper,custody and live backup remain separate approvals.
