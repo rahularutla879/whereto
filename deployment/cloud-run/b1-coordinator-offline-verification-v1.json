@@ -1,0 +1,102 @@
+{
+  "version": "53-B1-coordinator-offline-verification-v1",
+  "fictionalOnly": true,
+  "tests": {
+    "modules": [
+      "deployment.test_b1_coordinator",
+      "deployment.test_b1_pipeline",
+      "deployment.test_b1_gcs",
+      "deployment.test_b1_gcs_writer",
+      "deployment.test_b1_prerequisites",
+      "deployment.test_b1_owner_crypto"
+    ],
+    "run": 64,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 18.587
+  },
+  "fullCoordinatorFixture": {
+    "result": {
+      "status": "VERIFIED",
+      "manifestSHA256": "4b4891981c9ca2980f621ea496f8a7c7ddf6c582efa1e15239fc12bffad3360e",
+      "fourObjects": 4,
+      "environment": "FICTIONAL_NATIVE_PG17",
+      "bytes": 39115,
+      "sourceSessions": 3
+    },
+    "serverVersion": "17.12 (Postgres.app)",
+    "schemaSHA256": "852e892ebfe6347daa16cffbbdf3030ead593b1399bdd40b26264f9ca266128f",
+    "hiddenSyntheticPrompts": 4,
+    "uploads": 4,
+    "downloads": 4,
+    "actualCloudOperations": 0,
+    "genuineKeyAccesses": 0
+  },
+  "temporaryNativeSourceStopped": true,
+  "fixtureDirectoryRemoved": true,
+  "coordinatorSHA256": "ebf1cd552709064cd0aeccc75d3e92f02a69ee13ede102e30f46d1ced892a6da",
+  "sourceSHA256": {
+    "deployment/b1_coordinator.py": "ebf1cd552709064cd0aeccc75d3e92f02a69ee13ede102e30f46d1ced892a6da",
+    "deployment/b1_coordinator_io.py": "f8b2710b3f80808675f9709122946a53ce454bcfe6ec6a7cf00af51ac5fa6b98",
+    "deployment/b1_encrypt_capped.py": "55dede46d01c38ea9d963ff991bfc3b06357cf407ba5a6a6ba66f6a091235fcd",
+    "deployment/b1_pipeline.py": "d4e59989e6d638070251058f6a708d1bc3c083207b0321b9cd0c2733f17e858d",
+    "deployment/b1_gcs.py": "30d23a182a9841cb5bbda9392ff3ae2569f7e6a7875f9c69e3d6ab96216aa8f4",
+    "deployment/b1_gcs_writer.py": "9d2adc8fadf86a75ab425c3a25da1bbc5763f4cb7bda4910deb0a276679ce253",
+    "deployment/sql/b1-application-baseline-readonly-v2.sql": "87605bd924580fbc4b2b87f0258e135b855701960b483bd4daf167af6cc5ee4c",
+    "deployment/sql/b1-fixture-roles-v1.sql": "45ce5123223c51f77a5fb680e4a6255557171618f2b695744a16cb608df0dd25",
+    "backend/migrations/0001_initial_planning.sql": "216804e812b475ddf4614a9e8632150a5d5b901ef3c55309f62d76c3c577410e",
+    "backend/migrations/0002_private_saved_plans.sql": "07bbc4289493ac122afdad288f73a0e61019915ae287cacfe7fe7db66a08028f",
+    "deployment/cloud-run/b1-gcs-G1-verification-complete-v1.json": "18acfb60c00a7bd693ee2abd7f547974214888ada37f6349340f4c1785666cf9",
+    "deployment/cloud-run/b1-G2-writer-enrollment-complete-v1.json": "b52d00e02bab3d3f3f0cb34c9c9be0b370a7b610c5238b121599ed7300ccfe3c",
+    "deployment/cloud-run/b1-owner-key-fictional-test-complete-v1.json": "c3248cf6bb15ed01684b21756e0e5eacc84d47b70eba3663cd7184e3f430dfd8",
+    "deployment/cloud-run/b1-final-nonproduction-verification-v1.json": "68cb704e84fdd40d6abf482cd8ea36d01502acd8ea81981168acb65867a46950",
+    "backend/dev_start.py": "672c9f4f4f5deedc0ed4b97989cdeda3e3d5768f65d09f6405f63edcc7449b27",
+    "deployment/test_b1_coordinator.py": "ad122318e4a6e870569e8726d4025d217baaee627b0d41233fcb8b30e8cecb8e"
+  },
+  "genuinePrivateKeyReads": 0,
+  "liveSupabaseConnections": 0,
+  "actualGCSCalls": 0,
+  "IAMChanges": 0,
+  "providersOrFinancialGrants": 0,
+  "consumedG1G2OrOwnerTestReplayed": false,
+  "notTested": [
+    "live Supabase source/CA/locale/data",
+    "real GCS IAM/transfer or SDK responses",
+    "genuine private-key decryption",
+    "actual independent recovery custody/off-project media",
+    "live FileVault-gated recovery",
+    "frontend/browser/application deployment"
+  ],
+  "developmentFindings": [
+    "libpq rejected /dev/null as a password file; use empty0600 regular files",
+    "macOS Bash compound tests under errexit did not stop; explicit if/exit guards added",
+    "journal event argument collision corrected before acceptance",
+    "fixture-only PTY transcript collection corrected; encrypted fictional four-prompt path passes",
+    "one early ResourceWarning; command lifecycle now has unconditional reap; final log checked below",
+    "Native archive inspection initially rejected FK CONSTRAINT and needed whitespace-safe parsing; corrected without allowing extra tables/external objects"
+  ],
+  "resourceWarningInFinalLog": false,
+  "baselineCommit": "4f5bd2aeb8a919770fdcf322d976ce0cc73b0e56",
+  "date": "2026-12-02",
+  "command": "backend/.venv/bin/python -B -m unittest deployment.test_b1_coordinator deployment.test_b1_pipeline deployment.test_b1_gcs deployment.test_b1_gcs_writer deployment.test_b1_prerequisites deployment.test_b1_owner_crypto -v",
+  "acceptanceRunner": "/private/tmp/whereto-b1-coordinator-checks.py",
+  "localEvidenceDirectory": "/private/tmp/b1c-evidence-xeyvq8bm",
+  "testLogSHA256": "bd16029b36fd71b8db450d0209005e67927d6207ff4887cc1064455e9a4ea00d",
+  "genuineB1Authorized": false,
+  "genuineB1Executed": false,
+  "historicalSourcePinsRewritten": false,
+  "handbookChaptersReviewedAndUpdated": [
+    12,
+    14,
+    15,
+    18
+  ],
+  "remainingGates": [
+    "actual recovery custodian and independent encrypted-key/passphrase recovery",
+    "distinct recovery reader with separately verified preexisting authority",
+    "independent off-project ciphertext destination and separately trusted receipt custody",
+    "quiet window, transfer/retention budget, exact private source/path enrollment",
+    "separate complete source-bound ONE_B1 authorization and owner-interactive decryption"
+  ]
+}

@@ -1,5 +1,9 @@
 # 12 — PostgreSQL Supabase Sessions and Saved Plans
 
+## Current once-only B1 implementation
+
+The [coordinator](../task53-b1-coordinator.md) now enforces the shared3session/60s direct-IPv6/TLS source window,250ms initial dump-lock wait and six-table/dependency scope. A complete fictional native PG17.12 encrypted export/restore passes exact table digests/counts, schema/grants/forced-RLS/dependencies and restricted-role refusal. Restore is a fresh Unix-socket-only cluster with no source credentials and matching available locale. Genuine backup/locale/data recovery remains untested and unauthorized; the consumed owner-key prerequisite passed separately. Historical pending statements below describe their earlier checkpoints.
+
 ## Current local B1 prerequisite boundary
 
 The [final non-production checks](../task53-b1-final-nonproduction.md) verified installed absolute-path PG17.12 tool hashes and version/help commands; no server was started or database contacted. Major17 tools support the observed17.11 source in version terms, while actual TLS/locale/export/recovery remains untested. The public RSA3072 recipient is verified; private-key encryption/pair match and custody are still pending. The proposed owner-only Terminal test requires separate approval and hidden local OpenSSL passphrase prompts. Fictional encrypted-key/round-trip/tamper/wrong-recipient tests passed; a synthetic-key pass is not owner-key acceptance. Never stream failed or unauthenticated decryption into restore. Older absent-tool statements below describe earlier checkpoints. Original B1v2 pins are preserved; future execution must bind current reviewed inputs.

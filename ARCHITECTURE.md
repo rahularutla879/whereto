@@ -1,3 +1,7 @@
+## Once-only B1 operator coordinator — outside application runtime
+
+`deployment.b1_coordinator` joins the unchanged stream/GCS/baseline helpers through finite command adapters in `b1_coordinator_io` and a capped public-only encryption child. A source/tool/recipient/writer-bound private manifest is required. Export permanently claims intent before source/cloud work, then stops for a separately claimed owner foreground decryption; fresh recovery has no source credentials and restores only to a new Unix-socket PG17 cluster. All four ciphertext hashes/generations are bound by a separately trusted receipt; verified off-project delivery gates acceptance. No runtime/image/source-cohort/dependency or cloud-resource change. [Offline proof and remaining real enrollment](docs/task53-b1-coordinator.md).
+
 ## Owner-only B1 cryptographic prerequisite
 
 `deployment/b1_owner_crypto_test_PROPOSED.sh` is a separately approved owner-foreground Terminal procedure, outside all runtime/backup execution paths. It uses the existing OpenSSL binary for public-pair derivation and fictional CMS authentication checks; Python never reads a genuine private key. `b1_owner_tag_fixture.py` only locates/mutates the tag of a small definite-DER fictional envelope. It is not a general CMS parser or production backup validator. No live exporter, key loader, network client or new application dependency is added. [Verified boundary and pending owner choices](docs/task53-b1-final-nonproduction.md).

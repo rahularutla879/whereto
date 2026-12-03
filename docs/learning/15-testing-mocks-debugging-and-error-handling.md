@@ -1,5 +1,9 @@
 # 15 — Testing Mocks Debugging and Error Handling
 
+## Complete fictional backup trace and failure injection
+
+[B1 offline acceptance](../../deployment/cloud-run/b1-coordinator-offline-verification-v1.json) records64passing cases:26coordinator cases plus38existing helper checks. Native PostgreSQL17.12, verified loopback IPv6/TLS, test-only encrypted RSA3072/CMS keys, four hidden synthetic prompts and isolated exact restore are real local operations. GCS command responses, principals, custody and off-project directories are controlled fictional fixtures; no actual SDK/cloud/genuine-key acceptance is implied. Size/deadline/identity/IAM/archive/corruption mutations, abrupt process exit, uncertain upload and replay all refuse. Temporary clusters stop and fixture directories are removed. Preserve development failures and untested live boundaries; do not replay consumed genuine tests.
+
 [Course contents](README.md) · [Glossary](GLOSSARY.md)
 
 

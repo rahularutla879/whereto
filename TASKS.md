@@ -1,3 +1,13 @@
+## Task53 B1 offline coordinator checkpoint — complete; genuine B1 pending
+
+- [x] Assemble existing helpers into source-bound once-only export/owner handoff/recovery; enforce original shared source and aggregate ciphertext limits.
+- [x] 64 focused offline tests, including complete fictional native PG17/TLS/authenticated recovery and refusal/replay cases; task clusters stopped.
+- [x] Preserve consumed G1/G2/key-test evidence, historical financial records and source pins; update handbook12/14/15/18 only.
+- [ ] Owner supplies real recovery custody, independent ciphertext/trusted receipt destinations and distinct authorized reader; privately bind source/paths and quiet window/budget.
+- [ ] Separate final manifest/source-bound ONE_B1 approval, owner-interactive decryption, genuine backup/recovery result; then resume private Cloud Run preparation. No live execution in this checkpoint.
+
+[Exact implementation/evidence/remaining actions](docs/task53-b1-coordinator.md).
+
 ## Task52/53 — one-B1 final approval proposal, not execution-ready
 
 [Current source-bound scope and exact owner actions](docs/task53-b1-execution-authorization.md) preserve completed G1/G2/tools/key tests. Owner must select genuine custody/off-project copy and a distinct verified reader; approve any missing read grant separately. Codex still needs to assemble/offline-test and hash the once-only coordinator around reviewed helpers and enroll exact paths/private operator inputs before final execution approval. No code drift since2273c10; old3B1v2 pin differences documented rather than rewritten. No private key,live data,transfer,restore or cloud access in this preparation.

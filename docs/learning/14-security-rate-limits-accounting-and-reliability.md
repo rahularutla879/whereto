@@ -1,5 +1,9 @@
 # 14 — Security Rate Limits Accounting and Reliability
 
+## Once-only backup authority is separate from runtime finance
+
+The [B1 coordinator](../task53-b1-coordinator.md) requires source/tool/public-recipient/writer pins and genuine custody/reader/off-project gates. Exclusive fsynced intents consume export and recovery independently, including lost responses; no retry, fallback or ledger reset is offered. Only a separately approved owner Terminal script may load the real encrypted key, with hidden prompts and no passphrase transport. Download authentication precedes restore. This operator workflow changes no financial ledger, grant, witness, epoch, provider or application authority.
+
 [Course contents](README.md) · [Glossary](GLOSSARY.md)
 
 

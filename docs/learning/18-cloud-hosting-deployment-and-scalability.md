@@ -1,5 +1,9 @@
 # 18 — Cloud Hosting Deployment and Scalability
 
+## B1 coordinator offline checkpoint
+
+The [once-only coordinator](../task53-b1-coordinator.md) is implemented and tested locally. It reuses completed G1/G2 evidence and the create-only writer; future preflight only reads existing state and cannot repair IAM/create resources. Exact-generation downloads use a distinct enrolled reader and compare trusted SHA256 values; GCS alone cannot provide independent recovery custody. Real custody/off-project/reader/budget/source enrollment and a separate final B1 approval remain unfilled. Fictional success does not authorize live exports, transfers, genuine-key use, N1v6/N2 or Cloud Run. Resume private deployment after reporting genuine verified recovery.
+
 ## Local prerequisite checks do not replay cloud enrollment
 
 The [current B1 checkpoint](../task53-b1-final-nonproduction.md) verified saved G1/G2 evidence hashes locally, without querying cloud state or replaying consumed operations. Native tools/public recipient now pass local checks; the genuine private-key test remains separately gated. Writer objectCreator grants do not provide read-only recovery, independent custody or a trusted off-project ciphertext/hash copy. Those owner choices and a current source-bound bounded export/upload/disposable-restore approval remain necessary. No live backup, token mint or hosting/network/financial authority is conferred.
