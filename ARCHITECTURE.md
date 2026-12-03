@@ -1,3 +1,7 @@
+## Source-bound connectivity preparation outside the six-service runtime
+
+`deployment/demo_readiness.py` performs offline source/SDK/image checks and renders only a separate IAM proposal; its strict policy-delta validator admits one exact temporary agent binding. `deployment/ipv6_tls_probe.py` prepares one unauthenticated pinned IPv6 PostgreSQL SSLRequest and verified CA/hostname TLS, without SQL, DNS, credentials or retries. A later temporary job would override the existing backend image entrypoint, never add a permanent seventh service or load the financial runtime. No deployment command is emitted before real target/security/job gates. Existing compiler/runtime/source cohorts, independent witness authority and all six published images remain unchanged. [Bounds and owner approvals](docs/task53-demo-connectivity-readiness.md).
+
 ## N1v6 forensic validation — no executor or runner change
 
 `deployment.n1v6_evidence_v3` validates the immutable captured amendment separately from the stopped runner. It verifies the139-file index, individual outputs, full before/after categories and exact documented endpoint/routing delta; it cannot invoke cloud commands or resume consumed execution. The v3 result closes only the captured checkpoint, leaving deployment/financial authority unchanged. [Evidence and limits](docs/task53-n1v6-evidence-review.md).

@@ -1,5 +1,9 @@
 # 15 — Testing Mocks Debugging and Error Handling
 
+## Test a connection probe without performing its connection
+
+[Connectivity preparation](../task53-demo-connectivity-readiness.md) has 18 new offline tests: fictional socket/TLS transports check one SSLRequest without authentication or SQL, pinned source/peer, CA/hostname-required settings, timeout and no fallback behavior; actual OpenSSL rejects malformed fictional CA before any socket. Policy tests admit only the exact temporary agent binding and reject unrelated changes/replay/source/SDK drift.25 existing deployment-projection tests also pass. Strict audit denial proves new tests create no sockets/processes; regression exceptions allow only exact local shell-syntax/missing-proof checks. This is protocol/refusal testing, not live TLS, managed Redis/SQL or hosted-browser acceptance. No genuine secret/key or provider transport is exercised.
+
 ## Preserve a stopped runner; test a separate forensic validator
 
 The [N1v6 captured-evidence review](../task53-n1v6-evidence-review.md) leaves the live runner/failure untouched and validates the complete pinned capture offline.69cases include34new exact-delta/integrity cases and35unchanged runner cases. Tests reject unrelated fields/resources, wrong route-specific priorities, changed evidence, duplicate identities and invented historical success. Actual captured fixtures stay private; tests use memory or temporary copies, with a process/network audit guard. Passing proves this captured amendment's metadata delta, not current Cloud state, runtime connectivity or financial authority.

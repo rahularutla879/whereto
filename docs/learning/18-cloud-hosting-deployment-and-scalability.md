@@ -1,5 +1,9 @@
 # 18 — Cloud Hosting Deployment and Scalability
 
+## Current account-based next steps, without provisioning
+
+[December 3connectivity preparation](../task53-demo-connectivity-readiness.md) rechecks a remaining Free Supabase slot (inferred from one organization/project plus available creation form) and Redis EssentialsRAM 250 MB/GCP us-east4/HA None/persistence None$6quote before tax, cancelled without purchase. Start with a separately approved empty target; gate a one-connection TLS-only temporary job on target/image-security/IAM/job approval. The documented publicIPAdmin agent role is broad project-wide authority; the proposed expiry does not imply subnet confinement. Delay N2/Redis until testing is near: conservative 744-hour NAT plus one used IPv4 subtotal $37.06, or$43.06 with nominal Redis, before processing, egress, tax and other hosting. Actual NAT assignments are unverified, not six just because there are six services. Published image cohort/private IAP topology is preserved; real witness/model/financial/security/storage/secret approvals still precede genuine startup and traffic.
+
 ## N1v6 closed from the immutable independent readback
 
 The [separate v3 evidence validator](../task53-n1v6-evidence-review.md) accepts only the recorded output-only VM_AND_FR endpoint, expected fingerprint change, assigned `/64` and distinct automatic subnet0/default1000routes. Official routing semantics support the result; the exact numeric subnet value is also corroborated by43existing captured subnet routes, not asserted as a universal API guarantee. Complete captured IAM/firewall/resource preservation and139file hashes pass;69offline tests pass without Cloud operations. The consumed subnet amendment must never run again. Service-agent IAM, N2/Redis, current connectivity and independent witness/model/financial/security/deployment approvals remain separate.

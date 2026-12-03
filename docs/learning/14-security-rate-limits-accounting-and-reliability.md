@@ -1,5 +1,9 @@
 # 14 — Security Rate Limits Accounting and Reliability
 
+## Connectivity permission is not application or financial authority
+
+The [external IPv6preparation](../task53-demo-connectivity-readiness.md) distinguishes the Google-managed Run agent from six workload identities. The documented publicIPAdmin role has project-wide address/prefix reach; a temporary condition restricts time, not subnet/region. No smaller supported custom minimum is asserted. Exact policy-delta tests reject unrelated changes, extra members, unconditional grants and replay. TLS reachability uses no credentials/SQL and cannot enroll witness/epoch, accept image risk or authorize providers. A genuine independent witness administrator and restore controller remain mandatory.
+
 ## Once-only backup authority is separate from runtime finance
 
 The [B1 coordinator](../task53-b1-coordinator.md) requires source/tool/public-recipient/writer pins and genuine custody/reader/off-project gates. Exclusive fsynced intents consume export and recovery independently, including lost responses; no retry, fallback or ledger reset is offered. Only a separately approved owner Terminal script may load the real encrypted key, with hidden prompts and no passphrase transport. Download authentication precedes restore. This operator workflow changes no financial ledger, grant, witness, epoch, provider or application authority.

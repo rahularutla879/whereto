@@ -1,0 +1,374 @@
+{
+  "B1DeferredUnchanged": true,
+  "IAM": {
+    "approved": false,
+    "beforeAttempt": [
+      "Reverify exact source/SDK/version, clean relevant working tree and owner identity",
+      "Fresh project policy v3 and actual service-agent identity; no existing/uncertain duplicate grant",
+      "Fresh role definition must match all 51 observed permissions; policy conditions/hierarchy/permissions must allow exact grant",
+      "Check UTC deadline is future; create exclusive local execution intent before grant",
+      "One approved command; independently read v3 IAM and validate exact delta; stop on any uncertainty, no repair/replay"
+    ],
+    "commandForSeparateApproval": [
+      "/opt/homebrew/bin/gcloud",
+      "projects",
+      "add-iam-policy-binding",
+      "where-to-512422",
+      "--member=serviceAccount:service-895186533714@serverless-robot-prod.iam.gserviceaccount.com",
+      "--role=roles/compute.publicIpAdmin",
+      "--condition=expression=request.time < timestamp(\"2026-12-05T00:00:00Z\"),title=whereto-ipv6-connectivity-review-v1,description=Temporary external IPv6 Direct VPC preparation only",
+      "--quiet"
+    ],
+    "condition": {
+      "description": "Temporary external IPv6 Direct VPC preparation only",
+      "expression": "request.time < timestamp(\"2026-12-05T00:00:00Z\")",
+      "title": "whereto-ipv6-connectivity-review-v1"
+    },
+    "customRoleSupportedMinimumVerified": false,
+    "expectedImmediateCostUSD": 0,
+    "furtherGrantOrRenewalAutomatic": false,
+    "preserveDefaultServiceAgentRole": true,
+    "principal": "service-895186533714@serverless-robot-prod.iam.gserviceaccount.com",
+    "project": "where-to-512422",
+    "role": "roles/compute.publicIpAdmin",
+    "subnetOrRegionRestrictionVerified": false,
+    "supportedMinimum": "Smallest documented supported predefined addition found, not proven minimal individual permissions"
+  },
+  "N1AndN1v6PermanentlyConsumed": true,
+  "N2": {
+    "actualAssignmentCountVerified": false,
+    "approved": false,
+    "conservative32TierHourlyUSD": 0.0448,
+    "excludes": [
+      "tax",
+      "network egress",
+      "processing",
+      "Run compute/requests",
+      "logging",
+      "registry",
+      "secrets",
+      "witness/storage"
+    ],
+    "executeNow": false,
+    "gatewayPerAssignedVMHourlyUSD": 0.0014,
+    "hoursWorksheet": 744,
+    "note": "Six services do not establish six billable NAT VMs. Published table rounds over32 rate to .044; use conservative32*.0014 in worksheet, not a promised bill or provider hard cap. Router has no separate compute instance.",
+    "perGiBProcessedUSD": 0.045,
+    "publishedOver32GatewayHourlyUSD": 0.044,
+    "resources": [
+      "one reserved static IPv4 whereto-staging-egress",
+      "one router whereto-staging",
+      "one Public NAT whereto-staging"
+    ],
+    "unchangedProposal": "deployment/cloud-run/network-N2-PROPOSED-v1.sh",
+    "unusedReservedIPv4HourlyUSD": 0.01,
+    "usedIPv4HourlyUSD": 0.005,
+    "worksheetUSD": {
+      "IPv4Unused": 7.44,
+      "IPv4Used": 3.72,
+      "NATAndIPConservative32Tier": 37.0512,
+      "NATAndIPOneAssignedVM": 4.7616,
+      "withNominalRedis": 43.0512
+    }
+  },
+  "Redis": {
+    "ACLsConfigured": false,
+    "CIDRRules": 4,
+    "HA": "None",
+    "RAMOnlyMB": 250,
+    "TLSConfigured": false,
+    "allowlistsConfigured": false,
+    "approved": false,
+    "automaticUpgradeOrAddon": false,
+    "clientVersionCompatibilityVerified": false,
+    "cloud": "Google Cloud",
+    "connectionLimit": 256,
+    "data": "fictional only until separate enrollment acceptance",
+    "databasesMaximum": 1,
+    "datasetMB": 250,
+    "displayedVersion": "8.8",
+    "hourlyDisplayedUSD": 0.008,
+    "monthlyUSD": 6,
+    "networkIncludedGB": 100,
+    "observedDate": "2026-12-03",
+    "opsPerSecond": 1000,
+    "paymentMethodEnrolled": false,
+    "persistence": "None",
+    "plan": "Essentials",
+    "proposedName": "whereto-demo-evidence-v1",
+    "purchaseGate": "Fresh identical exact quote/fees and owner-entered payment/terms; stop on any changed price/configuration. Do not buy long before N2/test window",
+    "region": "us-east4",
+    "separateSecurityTestScope": [
+      "TLS verified CA/hostname and plaintext refusal",
+      "Distinct restricted publisher/reader ACLs, default-user refusal, namespace separation",
+      "noeviction; verify actual usable capacity against 128MiB evidence ceiling plus overhead",
+      "Existing exact Lua create-only CAS and absolute-expiry commands against fictional keys only",
+      "At most 64 fictional keys, 1MiB payload, 256 commands, two clients, one 60-second window, zero retries; exact test runner still to be reviewed",
+      "Negative ACL/tamper/expiry/replay and safe refusal after evidence loss; no snapshots/export of app evidence",
+      "Actual N2 static IPv4 /32 enrolled only under later explicit allowlist approval; no guessed IP or broad CIDR"
+    ],
+    "source": "Authenticated Redis console unpaid draft; cancelled, zero databases afterward",
+    "taxesIncluded": false
+  },
+  "SDK": {
+    "files": {
+      "VERSION": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/VERSION",
+        "sha256": "213f2dbf83119706b2ddb9a281e26d4eb91fb0961ea24f9f9d0fd5af31f0d8fa"
+      },
+      "bin/gcloud": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/bin/gcloud",
+        "sha256": "7fac5c0ff7cfe0d74ea032422013eb9a2c3c65c8709a7d53b9ab18822f2d280c"
+      },
+      "lib/googlecloudsdk/api_lib/compute/client_adapter.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/client_adapter.py",
+        "sha256": "df9fb2ea1b7325c0139033d123a496d3ef2869276694d4740fe976af38dcbd5d"
+      },
+      "lib/googlecloudsdk/api_lib/compute/subnets_utils.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/subnets_utils.py",
+        "sha256": "32f10c7ace9279c759e7abf6acfb28215912916c1e3e3a90f8bb100c0758e818"
+      },
+      "lib/googlecloudsdk/core/properties/sections/compute.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/core/properties/sections/compute.py",
+        "sha256": "ccf975b870177b3ac6311b0ae4bd71d35dac676c97ba1442d5e9e53c982e6c8d"
+      },
+      "lib/surface/compute/networks/subnets/update.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/surface/compute/networks/subnets/update.py",
+        "sha256": "70b460d925b607d05f547ffb1aa0fed45d2643ecec58d7d06afcbc9625961189"
+      },
+      "lib/surface/projects/add_iam_policy_binding.yaml": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/surface/projects/add_iam_policy_binding.yaml",
+        "sha256": "66eca2cb4b2c8f87506ab6e7147bd759dcb9f2be575799d0ae980cc89ca143f7"
+      }
+    },
+    "launcherResolved": "/opt/homebrew/share/google-cloud-sdk/bin/gcloud",
+    "root": "/opt/homebrew/share/google-cloud-sdk",
+    "version": "590.0.0"
+  },
+  "TLSProbe": {
+    "CPU": 1,
+    "DNSFallback": false,
+    "IPv4Fallback": false,
+    "SQLStatements": 0,
+    "approved": false,
+    "budgetApproved": false,
+    "commandOverride": [
+      "/opt/venv/bin/python",
+      "-c",
+      "EXACT_REVIEWED_PROBE_AND_PUBLIC_TARGET_NOT_YET_RENDERED"
+    ],
+    "connections": 1,
+    "credentials": 0,
+    "existingImageRole": "backend",
+    "jobDisplayNameProposalOnly": "whereto-ipv6-tls-once-v1",
+    "maxRetries": 0,
+    "memory": "512Mi",
+    "network": "whereto-staging",
+    "networkStartupCaveat": "Direct VPC cold starts can exceed a minute; a timeout is a failed/uncertain test, never permission to retry",
+    "notProvenByTLS": [
+      "SQL authentication/connection budgets or managed SQL bootstrap compatibility",
+      "Six-service workload performance, Redis or provider readiness"
+    ],
+    "parallelism": 1,
+    "permanentServiceAdded": false,
+    "port": 5432,
+    "processDeadlineSeconds": 20,
+    "proposedSetupBudgetUSD": 0.1,
+    "purpose": "Unauthenticated PostgreSQL SSLRequest/TLS only to a separately created empty demo target",
+    "region": "us-east4",
+    "secretMounts": 0,
+    "source": "deployment/ipv6_tls_probe.py",
+    "sourceIPv6CIDR": "2600:1900:4090:b9f::/64",
+    "sourceSHA256": "e877e7dc53ba2e9bf2e0def76a38a1dbc0fb10d1763e7a98b553160ad97d3bd3",
+    "subnet": "whereto-staging",
+    "targetPublicEnrollment": null,
+    "taskTimeoutSeconds": 120,
+    "tasks": 1,
+    "unresolvedGates": [
+      "Actual separate empty project ref/direct AAAA/public CA hash and reviewed target JSON",
+      "Explicit current security disposition for exact existing backend image, without treating artifact storage approval as runtime acceptance",
+      "Fresh temporary agent IAM grant and network/policy/quota/conflict readback",
+      "Exact source-bound one-job create/describe/execute-once/read-result/delete approval, private invocation and local exclusive intent; no deploy command emitted yet"
+    ],
+    "vpcEgress": "all-traffic"
+  },
+  "authorized": false,
+  "baselineCommit": "79be3d96410051a4391f18b0962568c0f44e19cd",
+  "currentReadOnlyIAM": {
+    "RunAgentBindings": [
+      {
+        "condition": null,
+        "role": "roles/run.serviceAgent"
+      }
+    ],
+    "atUTC": "2026-12-03T19:29:32.147003+00:00",
+    "publicIPRolePermissionCount": 51,
+    "publicIPRolePermissions": [
+      "compute.addresses.create",
+      "compute.addresses.createInternal",
+      "compute.addresses.createTagBinding",
+      "compute.addresses.delete",
+      "compute.addresses.deleteInternal",
+      "compute.addresses.deleteTagBinding",
+      "compute.addresses.get",
+      "compute.addresses.list",
+      "compute.addresses.listEffectiveTags",
+      "compute.addresses.listTagBindings",
+      "compute.addresses.setLabels",
+      "compute.addresses.use",
+      "compute.addresses.useInternal",
+      "compute.globalAddresses.create",
+      "compute.globalAddresses.createInternal",
+      "compute.globalAddresses.createTagBinding",
+      "compute.globalAddresses.delete",
+      "compute.globalAddresses.deleteInternal",
+      "compute.globalAddresses.deleteTagBinding",
+      "compute.globalAddresses.get",
+      "compute.globalAddresses.list",
+      "compute.globalAddresses.listEffectiveTags",
+      "compute.globalAddresses.listTagBindings",
+      "compute.globalAddresses.setLabels",
+      "compute.globalAddresses.use",
+      "compute.globalPublicDelegatedPrefixes.create",
+      "compute.globalPublicDelegatedPrefixes.delete",
+      "compute.globalPublicDelegatedPrefixes.get",
+      "compute.globalPublicDelegatedPrefixes.list",
+      "compute.globalPublicDelegatedPrefixes.updatePolicy",
+      "compute.publicAdvertisedPrefixes.create",
+      "compute.publicAdvertisedPrefixes.delete",
+      "compute.publicAdvertisedPrefixes.get",
+      "compute.publicAdvertisedPrefixes.list",
+      "compute.publicAdvertisedPrefixes.update",
+      "compute.publicAdvertisedPrefixes.updatePolicy",
+      "compute.publicDelegatedPrefixes.announce",
+      "compute.publicDelegatedPrefixes.create",
+      "compute.publicDelegatedPrefixes.createTagBinding",
+      "compute.publicDelegatedPrefixes.delete",
+      "compute.publicDelegatedPrefixes.deleteTagBinding",
+      "compute.publicDelegatedPrefixes.get",
+      "compute.publicDelegatedPrefixes.list",
+      "compute.publicDelegatedPrefixes.listEffectiveTags",
+      "compute.publicDelegatedPrefixes.listTagBindings",
+      "compute.publicDelegatedPrefixes.update",
+      "compute.publicDelegatedPrefixes.updatePolicy",
+      "compute.publicDelegatedPrefixes.use",
+      "compute.publicDelegatedPrefixes.withdraw",
+      "resourcemanager.projects.get",
+      "resourcemanager.projects.list"
+    ],
+    "rawHashes": {
+      "project-iam": {
+        "sha256": "5f31bf69c3f89df5c034c84d0d3cadc77a88aaad52427ec8d71398bfb928cdef"
+      },
+      "public-ip-role": {
+        "sha256": "9dd3343233aa27b03a4eec5a4957cbf75d2889b5a8fc30e53709c90d43225b46"
+      },
+      "run-agent-role": {
+        "sha256": "ca5d07d965b87fab90791db2aca79a37ecbc690216bc32409339cf90f6f8c97d"
+      }
+    },
+    "scopeLimit": "Project-policy observation, not a complete effective-access simulation across hierarchy/deny policies"
+  },
+  "date": "2026-12-03",
+  "emptyOperationalDatabase": {
+    "PGVersionVerified": false,
+    "allocationGuaranteed": false,
+    "approved": false,
+    "creationAuthorized": false,
+    "creationScope": "Exactly one new empty Free project in existing organization, no original project change, SQL/bootstrap/upgrade/paid IPv4/financial schema excluded",
+    "dataAPIDesired": false,
+    "emptyBaselineVerified": false,
+    "gitIntegration": false,
+    "host": null,
+    "newProjectFormAvailable": true,
+    "newProjectName": "whereto-private-demo",
+    "noCredentialReadOrGenerationByAgent": true,
+    "organizationDisplayName": "Where To",
+    "organizationPlanObserved": "Free",
+    "organizationsObserved": 1,
+    "originalProjectUntouched": true,
+    "ownerEntersDatabasePassword": true,
+    "plan": "Free",
+    "preferredSpecificRegion": "us-east-1",
+    "projectRef": null,
+    "projectsObserved": 1,
+    "quotaWarningObserved": false,
+    "regionOptionObserved": true,
+    "remainingFreeSlotInferred": 1
+  },
+  "executionReady": false,
+  "financialWitness": {
+    "administrator": null,
+    "blocks": [
+      "Current witness/policy/epoch enrollment and full genuine six-role readiness",
+      "Financial grants/provider traffic",
+      "Genuine outing acceptance and financial recovery readiness"
+    ],
+    "doesNotBlock": [
+      "This offline preparation",
+      "Separately approved temporary networking IAM/TLS probe after image-security disposition",
+      "Separately approved empty Free project creation",
+      "Separately approved N2/empty Redis and fictional security tests",
+      "Existing model/security/IAP reviews"
+    ],
+    "mustRemainIndependent": true,
+    "restoreController": null,
+    "secondOwnerAccountMaySubstitute": false
+  },
+  "officialSources": {
+    "IPv4": "https://cloud.google.com/vpc/network-pricing",
+    "NAT": "https://cloud.google.com/nat/pricing",
+    "RedisPlans": "https://redis.io/docs/latest/operate/rc/subscriptions/view-essentials-subscription/essentials-plan-details/",
+    "RedisTLS": "https://redis.io/docs/latest/operate/rc/security/database-security/tls-ssl/",
+    "SupabaseFree": "https://supabase.com/docs/guides/platform/billing-on-supabase",
+    "conditions": "https://docs.cloud.google.com/iam/docs/conditions-overview",
+    "directVPC": "https://docs.cloud.google.com/run/docs/configuring/vpc-direct-vpc",
+    "dualStack": "https://docs.cloud.google.com/run/docs/configuring/vpc-dual-stack-subnet",
+    "roles": "https://docs.cloud.google.com/iam/docs/roles-permissions/compute"
+  },
+  "operationsExecuted": {
+    "B1": 0,
+    "IAMChanges": 0,
+    "SQL": 0,
+    "SupabaseDataConnections": 0,
+    "providerCalls": 0,
+    "purchases": 0,
+    "readOnlyIAMQueries": 3,
+    "resourcesCreated": 0,
+    "secretsRead": 0
+  },
+  "publishedAMD64Manifests": {
+    "backend": "ddd0d355cf8027cd75c052a832c62483bd11c5ef53e9363b75ecfc88f73702ae",
+    "counter": "2398c26fcf4ec54e9ca03828a364d1ba16fc5225cbc37a56e4fe6e1b7b8fc84b",
+    "dispatcher": "2a56fbc05b0c2fbb340f0f2385d16086a534d9f8ff1c3f87fea72710baab904a",
+    "factory": "b0e0f96111dd735d2df4c0f04cc89569fe45557376202c39fdf2f0ec745e4d95",
+    "frontend": "ccb7ae14347dce29a5a183cabd8e7bac3eac47f68103e537c0275e54841e81a6",
+    "recovery": "8408d80c00e2bdbaa151772f01f5b98711b5e0f2c1967945487acd4a0ea5cec8"
+  },
+  "sourceSHA256": {
+    "deployment/candidates/registry-publication-v1/backend.config.json": "efccff6e32873726406c13ba279f23140239d03ddaf82eccb1407f3e48e7fbb8",
+    "deployment/candidates/registry-publication-v1/backend.manifest.json": "ddd0d355cf8027cd75c052a832c62483bd11c5ef53e9363b75ecfc88f73702ae",
+    "deployment/candidates/registry-publication-v1/counter.config.json": "a0ceac38af3e2bb602f14297b1b436cbd8c115d2d80c368a8271a37fa89d7bbb",
+    "deployment/candidates/registry-publication-v1/counter.manifest.json": "2398c26fcf4ec54e9ca03828a364d1ba16fc5225cbc37a56e4fe6e1b7b8fc84b",
+    "deployment/candidates/registry-publication-v1/dispatcher.config.json": "9f1c9e577b7bafbc66b5404882ad756384b4389fe5b08c0b53525ff87c82f93a",
+    "deployment/candidates/registry-publication-v1/dispatcher.manifest.json": "2a56fbc05b0c2fbb340f0f2385d16086a534d9f8ff1c3f87fea72710baab904a",
+    "deployment/candidates/registry-publication-v1/factory.config.json": "6edd9249751b84945104d490b6ba85ecffa3961fe3c5630ba366f3d5492e37c6",
+    "deployment/candidates/registry-publication-v1/factory.manifest.json": "b0e0f96111dd735d2df4c0f04cc89569fe45557376202c39fdf2f0ec745e4d95",
+    "deployment/candidates/registry-publication-v1/frontend.config.json": "85dd5c1166163aacf666f12af1822a3168051fba0e59bac73cbe86992193171f",
+    "deployment/candidates/registry-publication-v1/frontend.manifest.json": "ccb7ae14347dce29a5a183cabd8e7bac3eac47f68103e537c0275e54841e81a6",
+    "deployment/candidates/registry-publication-v1/images.json": "a453bf40a2eee979616b591716e616a62b382b8ca2eba850a45adb1890bbd0ce",
+    "deployment/candidates/registry-publication-v1/recovery.config.json": "5de182dc95db188dd98dc9f5ca0254998216fa2814351c31d22fec84fa1ba9c0",
+    "deployment/candidates/registry-publication-v1/recovery.manifest.json": "8408d80c00e2bdbaa151772f01f5b98711b5e0f2c1967945487acd4a0ea5cec8",
+    "deployment/cloud-run/network-N1v6-verification-complete-v3.json": "cb0100a4ee3d0f8e97bc20cb1a1c54cf9e89ec1629dccaf64023c623f2b7ba81",
+    "deployment/cloud-run/network-N2-PROPOSED-v1.sh": "e28181c12a446a545663104eef4bdcbf1bc079b21f98b7eb323cae79c4ff6490",
+    "deployment/cloud-run/network-storage-staging-PROPOSED-v1.json": "4a6744b9ab7ccb18220117ce0f728d562502fc46928675ea74466706eeba38ad",
+    "deployment/cloud_run.py": "fb5015551174a2652186755b7ad4e00b85fdc43e0b288c9acbdd19a07adc2eee",
+    "deployment/cloud_run_real.py": "4a93e4b25429fefc7b895156e2dc84be4466f072296b3f3e1f96fb571e2beee2",
+    "deployment/demo_readiness.py": "19afd129c9df148484e29ae73bf6e9d4ff77434d2ab6b19802a4a187b5a9a48d",
+    "deployment/hosting_batch.py": "419b94dd79c0b8241c1500d7632020dd180949b95f0d3eddbe64f3705655084d",
+    "deployment/ipv6_tls_probe.py": "e877e7dc53ba2e9bf2e0def76a38a1dbc0fb10d1763e7a98b553160ad97d3bd3",
+    "deployment/publication_batch.py": "f6665ab9ec0ab91c5f260866d2562c42ea4e18636b82658facd02781602cbf35",
+    "deployment/test_demo_readiness.py": "b561bab14ddae39dc4738238d9492c358824408d682c9c6f0df8b33e780774fb"
+  },
+  "version": "53-demo-connectivity-PROPOSED-v1"
+}

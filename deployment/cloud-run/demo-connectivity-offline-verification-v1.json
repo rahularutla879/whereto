@@ -1,0 +1,52 @@
+{
+  "B1DeferredUnchanged": true,
+  "N1AndN1v6NeverRepeat": true,
+  "baselineCommit": "79be3d96410051a4391f18b0962568c0f44e19cd",
+  "date": "2026-12-03",
+  "executionReady": false,
+  "handbookChapters": 20,
+  "handbookReviewedUpdated": [
+    14,
+    15,
+    18
+  ],
+  "implementationSHA256": {
+    "deployment/demo_readiness.py": "19afd129c9df148484e29ae73bf6e9d4ff77434d2ab6b19802a4a187b5a9a48d",
+    "deployment/ipv6_tls_probe.py": "e877e7dc53ba2e9bf2e0def76a38a1dbc0fb10d1763e7a98b553160ad97d3bd3",
+    "deployment/test_demo_readiness.py": "b561bab14ddae39dc4738238d9492c358824408d682c9c6f0df8b33e780774fb"
+  },
+  "independentWitnessAndRestoreController": null,
+  "mutations": {
+    "B1": 0,
+    "IAM": 0,
+    "SQL": 0,
+    "cloud": 0,
+    "financial": 0,
+    "provider": 0,
+    "purchases": 0,
+    "secretReads": 0
+  },
+  "observations": {
+    "RedisQuote": "Authenticated exact unpaid 6 USD/month before tax, GCP us-east4, RAM-only250MB, noHA, noPersistence; cancelled, zero databases afterward",
+    "SupabaseDataAccess": false,
+    "freshReadOnlyIAMQueriesSucceeded": 3,
+    "remainingFreeSlot": "One inferred from authenticated one-organization/one-project inventory and available creation form; capacity not guaranteed"
+  },
+  "preservedPriorUncommittedPlanning": true,
+  "publishedImagesUnchanged": 6,
+  "scopeSHA256": "b61572370a97a0a71773a5833e447b10f54dc35c6643d3e64e9c44cf9746493d",
+  "tests": {
+    "actualCloudTLSRedisOrSQLTest": false,
+    "errors": 0,
+    "existingHostingPublicationNetworkProjection": 25,
+    "failures": 0,
+    "firstHarness": "Overbroad process denial blocked six legitimate local regression subprocesses; refined exact exceptions, no production guard/test disabled",
+    "forbiddenSocketOrCloudExecutorAttempts": 0,
+    "newOffline": 18,
+    "regressionAllowedLocalProcesses": 7,
+    "regressionExceptions": "sh -n syntax only; existing node verified-publication rejection for nonexistent fictional proof directories",
+    "skipped": 0,
+    "total": 43
+  },
+  "version": "53-demo-connectivity-offline-verification-v1"
+}

@@ -1,3 +1,13 @@
+## Private demo next provisioning boundaries — December 3
+
+- [x] Recheck authenticated Redis $6 RAM 250 MB/HA None/persistence None quote and cancel; zero databases remain.
+- [x] Check signed-in Supabase organizations/project inventory and Free creation form; one remaining slot inferred, no creation/SQL/password access.
+- [x] Fresh read-only Run agent/publicIP-role/project-IAM review; prepare one temporary agent-only/project-only binding with explicit broad resource reach.
+- [x] Source-bound inert IPv6 TLS-only probe/preparation,18 new + 25 existing offline tests; six published images and historical controls preserved.
+- [ ] [Next exact approval: one empty Free target](docs/task53-demo-connectivity-readiness.md); separately resolve current image-security findings, temporary IAM and exact one-job probe approval.
+- [ ] Later separately approve N2/R1/R2 near test window; no purchase/allowlist/settings authority today.
+- [ ] Genuine independent witness administrator/restore control, model/provider/financial/recovery/security/secret/IAP enrollment before six-service readiness and genuine traffic. N1/N1v6 complete; B1 remains deferred.
+
 ## N1v6 captured amendment checkpoint — verified and closed
 
 - [x] Review official Google API/routing docs and every captured before/after category; preserve original stopped evidence.
