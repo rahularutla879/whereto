@@ -1,0 +1,36 @@
+{
+  "version": "53-N1v6-evidence-bindings-v3",
+  "stoppedRecord": "deployment/cloud-run/network-N1v6-updated-verification-stopped-v2.json",
+  "approvedScope": "deployment/cloud-run/network-N1v6-corrected-PROPOSED-v2.json",
+  "evidenceIndexSHA256": "826bce811173cbbe192cf0343a4cdae9ec23c5b625e26f7deb2dafcfe6338a43",
+  "preservedSourceSHA256": {
+    "deployment/n1v6_runner.py": "19aed436cf61863c0d6f7a5fce7eda7ea46c9f5b57cddcc277354c80f0006671",
+    "deployment/test_n1v6_runner.py": "a4e029e8cb5115b08ca407dbbced707044d0302351e1ebcb580b463ee46f71b2",
+    "deployment/cloud-run/network-N1v6-corrected-PROPOSED-v2.json": "ebfefd02855209d636bba78be1311ac742b1f9123e851e71baa0ab63ca280709",
+    "deployment/cloud-run/network-N1v6-corrected-offline-verification-v2.json": "0cbab8c458b18e7ab468c3ba2d3b23d8d04ba511bfc573d79736f68af17dac66",
+    "deployment/cloud-run/network-N1v6-stopped-before-cloud-v1.json": "8f4eeea935dbf27b5d955dd3e56d50003782c5889fd4e0b65c0922554259defd",
+    "deployment/cloud-run/network-N1v6-updated-verification-stopped-v2.json": "dc5ecb9e4285c04851065732d2fb39eb7857b28e348b353401732585096c831e"
+  },
+  "documentationReviewedOn": "2026-12-03",
+  "references": [
+    {
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/subnetworks/get",
+      "supports": "ipv6GceEndpoint is output-only; VM_AND_FR indicates a range from Google IP Pool directly; fingerprint is an optimistic-locking resource hash"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vpc/docs/routes",
+      "supports": "Subnet routes are generated for IPv6 ranges; subnet routing precedes custom routes; an external IPv6 subnet produces a system ::/0 default route"
+    },
+    {
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/routes",
+      "supports": "Route priorities permit0 through65535; default is1000; network/gateway next-hop meanings"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vpc/docs/using-routes",
+      "supports": "Subnet routes are system-managed; route API/CLI visibility limitations"
+    }
+  ],
+  "priorityEvidenceBoundary": "Current English docs specify subnet-first precedence, not a universal numeric subnet priority guarantee. The exact0 value is corroborated by this captured automatic route and all43 preexisting subnet routes; validator admits only0 for this subnet route and1000 for the distinct default route. This is a documented-semantics inference plus pinned observed metadata, not an assertion that the API default1000 applies to subnet routes.",
+  "cloudExecutionOrAmendmentAuthority": false,
+  "originalRunnerOrAuthorizationMayBeReused": false
+}

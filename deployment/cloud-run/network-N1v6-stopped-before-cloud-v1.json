@@ -1,0 +1,33 @@
+{
+  "version": "53-N1v6-stopped-before-cloud-v1",
+  "date": "2026-12-03",
+  "atUTC": "2026-12-03T17:00:27.193898+00:00",
+  "baselineCommit": "caec0d01c0a4ff228cbb66c57239b0baf824f554",
+  "project": "where-to-512422",
+  "region": "us-east4",
+  "subnet": "whereto-staging",
+  "result": "STOPPED_LOCAL_PREFLIGHT_SOURCE_PATH_ERROR",
+  "error": "FileNotFoundError during local SDK source pin collection: runner incorrectly expected lib/googlecloudsdk/surface/compute/networks/subnets/update.py",
+  "responsibility": "Local verification runner path construction, not an observed Google Cloud failure",
+  "preflightPassed": false,
+  "freshCloudChecksExecuted": 0,
+  "subnetUpdateInvocations": 0,
+  "N1v6Complete": false,
+  "automaticRetries": 0,
+  "repairsAttempted": 0,
+  "attemptStoppedNoAutomaticReuse": true,
+  "runner": "/private/tmp/whereto-n1v6-once.py",
+  "runnerSHA256": "fbd6fae3461bac855ef4b02ce07c49269362cc7aa348b94211d69e10a57ac550",
+  "offlineChecks": {
+    "passed": 10,
+    "failed": 0,
+    "scope": "Fictional metadata delta/refusal and exclusive-intent checks; did not verify the SDK pin-file inventory path"
+  },
+  "cloudMutationOrIAMChange": false,
+  "paidResourceCreation": false,
+  "B1OrPrivateKeyAccess": false,
+  "databaseRedisSecretProviderOrFinancialOperation": false,
+  "currentCloudStateIndependentlyVerifiedThisAttempt": false,
+  "privateEvidenceDirectoryRelative": "backend/.local/53-N1v6-owner-caec0d0-20261203-v1",
+  "nextStep": "Stop. No runner correction, preflight replay or update under this stopped attempt; future correction/review and a fresh exact owner authorization are separate."
+}

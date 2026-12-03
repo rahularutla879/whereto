@@ -1,5 +1,13 @@
 # 18 — Cloud Hosting Deployment and Scalability
 
+## N1v6 closed from the immutable independent readback
+
+The [separate v3 evidence validator](../task53-n1v6-evidence-review.md) accepts only the recorded output-only VM_AND_FR endpoint, expected fingerprint change, assigned `/64` and distinct automatic subnet0/default1000routes. Official routing semantics support the result; the exact numeric subnet value is also corroborated by43existing captured subnet routes, not asserted as a universal API guarantee. Complete captured IAM/firewall/resource preservation and139file hashes pass;69offline tests pass without Cloud operations. The consumed subnet amendment must never run again. Service-agent IAM, N2/Redis, current connectivity and independent witness/model/financial/security/deployment approvals remain separate.
+
+## Corrected N1v6 local readiness is not cloud authorization
+
+The [v2 runner](../task53-n1v6-corrected-runner.md) resolves the real SDK launcher and pins exact590.0.0source/version, preserving the original one-subnet command and owner/IAM restrictions. Its default offline phase performs all local checks before a subprocess exists. Fresh approval binds the runner and new scope hashes; a new private evidence directory/exclusive intent prevents reusing the stopped attempt.35offline tests pass, but no fresh cloud metadata/update ran. Actual readback must preserve IPv4/PGA/routes/firewalls/IAM and stop on unknown deltas; service-agent IPv6 IAM and paid N2 remain separate.
+
 ## B1 coordinator offline checkpoint
 
 The [once-only coordinator](../task53-b1-coordinator.md) is implemented and tested locally. It reuses completed G1/G2 evidence and the create-only writer; future preflight only reads existing state and cannot repair IAM/create resources. Exact-generation downloads use a distinct enrolled reader and compare trusted SHA256 values; GCS alone cannot provide independent recovery custody. Real custody/off-project/reader/budget/source enrollment and a separate final B1 approval remain unfilled. Fictional success does not authorize live exports, transfers, genuine-key use, N1v6/N2 or Cloud Run. Resume private deployment after reporting genuine verified recovery.

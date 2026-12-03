@@ -1,3 +1,30 @@
+## N1v6 captured amendment checkpoint — verified and closed
+
+- [x] Review official Google API/routing docs and every captured before/after category; preserve original stopped evidence.
+- [x] Separate offline v3 validator admits exact endpoint/prefix/route changes only;139file hashes verify,69tests pass, no new Cloud calls.
+- [x] Record [sanitized point-in-time completion](deployment/cloud-run/network-N1v6-verification-complete-v3.json); NEVER rerun the consumed amendment.
+- [ ] Continue separately authorized private-demo prerequisites; N2/service-agent IAM/Redis/model/security/independent-witness gates remain. [Closure and limits](docs/task53-n1v6-evidence-review.md).
+
+## N1v6 v2 execution — update succeeded once; verification stopped
+
+- [x] Exact source/SDK/scope/working-tree checks and16fresh cloud preflight checks pass.
+- [x] Invoke approved update once, exit0; independently capture actual external `/64`2600:1900:4090:b9f::/64 and dual stack.
+- [x] Stop on unadmitted `ipv6GceEndpoint=VM_AND_FR`; no retry/repair/additional Cloud requests. Preserve captured priority0IPv6 subnet route and all evidence.
+- [ ] Final N1v6 verification remains incomplete. Update authority consumed: do not rerun. [Exact partial result and preservation evidence](deployment/cloud-run/network-N1v6-updated-verification-stopped-v2.json).
+
+## N1v6 v2 local readiness — passed; no cloud execution
+
+- [x] Inspect actual SDK590.0.0 layout and correct source-root resolution without modifying SDK.
+- [x] Full offline preflight and35tests pass; process/network audit confirms zero gcloud/cloud operations.
+- [x] Preserve exact update, IAM/source/exclusive intent and stop/replay refusal; record new runner/scope hashes and fresh approval wording.
+- [ ] Fresh owner v2 approval before any live metadata/update; original stopped authorization cannot be reused. [Exact procedure](docs/task53-n1v6-corrected-runner.md).
+
+## N1v6 attempt — stopped before cloud execution
+
+- [x] Record local SDK source-path preflight error; no automatic repair or retry.
+- [x] Zero Cloud commands/update invocations; no N1/N2/IAM/resource/provider/financial operation.
+- [ ] N1v6 remains incomplete; future runner correction/review and fresh exact approval are separate. [Exact stopped result](deployment/cloud-run/network-N1v6-stopped-before-cloud-v1.json).
+
 ## Task53 B1 offline coordinator checkpoint — complete; genuine B1 pending
 
 - [x] Assemble existing helpers into source-bound once-only export/owner handoff/recovery; enforce original shared source and aggregate ciphertext limits.

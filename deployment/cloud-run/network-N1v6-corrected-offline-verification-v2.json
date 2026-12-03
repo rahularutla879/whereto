@@ -1,0 +1,75 @@
+{
+  "version": "53-N1v6-corrected-offline-verification-v2",
+  "date": "2026-12-03",
+  "runnerFile": "deployment/n1v6_runner.py",
+  "runnerSHA256": "19aed436cf61863c0d6f7a5fce7eda7ea46c9f5b57cddcc277354c80f0006671",
+  "scopeFile": "deployment/cloud-run/network-N1v6-corrected-PROPOSED-v2.json",
+  "scopeSHA256": "ebfefd02855209d636bba78be1311ac742b1f9123e851e71baa0ab63ca280709",
+  "testFile": "deployment/test_n1v6_runner.py",
+  "testSHA256": "a4e029e8cb5115b08ca407dbbced707044d0302351e1ebcb580b463ee46f71b2",
+  "SDKVersion": "590.0.0",
+  "SDKRootFromResolvedLauncher": "/opt/homebrew/share/google-cloud-sdk",
+  "correctedUpdateSource": "/opt/homebrew/share/google-cloud-sdk/lib/surface/compute/networks/subnets/update.py",
+  "SDKFileSHA256": {
+    "VERSION": "213f2dbf83119706b2ddb9a281e26d4eb91fb0961ea24f9f9d0fd5af31f0d8fa",
+    "bin/gcloud": "7fac5c0ff7cfe0d74ea032422013eb9a2c3c65c8709a7d53b9ab18822f2d280c",
+    "lib/googlecloudsdk/api_lib/compute/client_adapter.py": "df9fb2ea1b7325c0139033d123a496d3ef2869276694d4740fe976af38dcbd5d",
+    "lib/googlecloudsdk/api_lib/compute/subnets_utils.py": "32f10c7ace9279c759e7abf6acfb28215912916c1e3e3a90f8bb100c0758e818",
+    "lib/googlecloudsdk/core/properties/sections/compute.py": "ccf975b870177b3ac6311b0ae4bd71d35dac676c97ba1442d5e9e53c982e6c8d",
+    "lib/surface/compute/networks/subnets/update.py": "70b460d925b607d05f547ffb1aa0fed45d2643ecec58d7d06afcbc9625961189"
+  },
+  "localPreflight": "PASS: real launcher/root discovery, version, all SDK/source/Python/IAM-baseline hashes and fixed command rendering",
+  "readOnlyCommandsRendered": 16,
+  "exactUpdateCommandRendered": [
+    "/opt/homebrew/bin/gcloud",
+    "compute",
+    "networks",
+    "subnets",
+    "update",
+    "whereto-staging",
+    "--project=where-to-512422",
+    "--region=us-east4",
+    "--stack-type=IPV4_IPV6",
+    "--ipv6-access-type=EXTERNAL",
+    "--quiet"
+  ],
+  "tests": {
+    "command": "backend/.venv/bin/python -B -m unittest deployment.test_n1v6_runner -v",
+    "run": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.554
+  },
+  "externalProcessAndNetworkAuditEvents": [],
+  "actualGcloudInvocations": 0,
+  "liveCloudMetadataRequests": 0,
+  "subnetUpdateInvocations": 0,
+  "liveEvidenceDirectoryCreated": false,
+  "completeFictionalTrace": {
+    "preflightReplies": 16,
+    "updateReplies": 1,
+    "independentVerificationReplies": 16,
+    "realCloudOperations": 0
+  },
+  "installedSDKOrPythonModified": false,
+  "oldRunnerOrStoppedEvidenceModified": false,
+  "previousAuthorizationReusable": false,
+  "freshOwnerAuthorizationStillRequired": true,
+  "B1SecretsNetworkingIAMDatabaseRedisProvidersOrGrantsAccessedOrChanged": false,
+  "privateEvidenceDirectoryRelative": "backend/.local/n1v6-corrected-offline-20261203",
+  "notVerified": [
+    "Fresh live IAM/quota/policy/resource state",
+    "Actual gcloud/API update response and operation timing",
+    "Actual Google-assigned IPv6 range/routes and quota accounting",
+    "Posted invoice or cloud connectivity"
+  ],
+  "limitations": "Offline success is local runner readiness only. Fresh owner approval and live preflight remain mandatory; unknown live changes/errors stop without retry/repair.",
+  "standaloneOfflineCLI": {
+    "command": "backend/.venv/bin/python -B -m deployment.n1v6_runner offline",
+    "exit": 0,
+    "outputSHA256": "3fb037825c92b2183d38bd5982a748707fbd866eb210be33f275da1ae9955b46",
+    "localPreflight": "PASS",
+    "gcloudInvocations": 0
+  }
+}

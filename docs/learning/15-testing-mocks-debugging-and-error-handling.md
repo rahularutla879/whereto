@@ -1,5 +1,13 @@
 # 15 — Testing Mocks Debugging and Error Handling
 
+## Preserve a stopped runner; test a separate forensic validator
+
+The [N1v6 captured-evidence review](../task53-n1v6-evidence-review.md) leaves the live runner/failure untouched and validates the complete pinned capture offline.69cases include34new exact-delta/integrity cases and35unchanged runner cases. Tests reject unrelated fields/resources, wrong route-specific priorities, changed evidence, duplicate identities and invented historical success. Actual captured fixtures stay private; tests use memory or temporary copies, with a process/network audit guard. Passing proves this captured amendment's metadata delta, not current Cloud state, runtime connectivity or financial authority.
+
+## Test the local entrypoint before a once-only cloud operation
+
+The [corrected N1v6 runner](../task53-n1v6-corrected-runner.md) tests the whole actual launcher/root/version/hash discovery and command-rendering path under process/network denial. Earlier delta tests passed while a wrong SDK source path still prevented startup; that stopped evidence remains unchanged.35cases now cover the real offline entrypoint plus fictional cloud-shaped preflight/update/readback, missing files, hash/version drift, duplicate/partial/uncertain operations and stop/refusal behavior. Fixture replies prove local control flow, not actual IAM, API shapes, IPv6 allocation, connectivity or bills. A new authorization is required before live phases.
+
 ## Complete fictional backup trace and failure injection
 
 [B1 offline acceptance](../../deployment/cloud-run/b1-coordinator-offline-verification-v1.json) records64passing cases:26coordinator cases plus38existing helper checks. Native PostgreSQL17.12, verified loopback IPv6/TLS, test-only encrypted RSA3072/CMS keys, four hidden synthetic prompts and isolated exact restore are real local operations. GCS command responses, principals, custody and off-project directories are controlled fictional fixtures; no actual SDK/cloud/genuine-key acceptance is implied. Size/deadline/identity/IAM/archive/corruption mutations, abrupt process exit, uncertain upload and replay all refuse. Temporary clusters stop and fixture directories are removed. Preserve development failures and untested live boundaries; do not replay consumed genuine tests.

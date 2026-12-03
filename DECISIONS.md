@@ -1,3 +1,11 @@
+## 2026-12-03 — close captured N1v6 with a separate exact evidence validator
+
+Preserve the executed/stopped runner, authorization and raw evidence. Use official API/routing semantics and a separate offline-only validator to admit only the observed Google-pool endpoint, changed subnet fingerprint and exact local-subnet0/default1000route pair. Verify every other captured field/resource and all indexed hashes, with negative tests for unrelated changes. Distinguish documented semantics/inference from a universal numeric-priority guarantee, and captured point-in-time verification from live connectivity. Never rerun the amendment or convert this closure into new IAM/financial/deployment authority. [Sanitized closure](docs/task53-n1v6-evidence-review.md).
+
+## 2026-12-03 — verify SDK discovery inside the complete offline preflight
+
+Resolve the installed gcloud launcher first and pin the observed separate `lib/surface` and `lib/googlecloudsdk` trees, exact590.0.0version and every required file. Default to offline mode and test that exact local entrypoint under process/network denial, rather than testing only delta validators. Preserve the previous stopped runner/evidence; require a new hash-bound scope and exclusive live evidence directory. This correction grants no cloud authority or SDK modification. [Tests and exact fresh approval](docs/task53-n1v6-corrected-runner.md).
+
 ## 2026-12-02 — consume B1 phases durably; owner alone loads the key
 
 Reuse reviewed helpers behind a once-only manifest-bound coordinator. One monotonic60s source window covers at most3sessions; one64MiB allowance covers exactly4ciphertexts. Fsynced exclusive claims and per-operation intent refuse replay after uncertain source/upload completion. Export stops before private-key access; a separately approved foreground owner script authenticates all downloads before a fresh credential-free restore continuation. Recovery custody, independently trusted receipts, off-project ciphertext and a distinct authorized reader remain mandatory real gates; fictional acceptance cannot enroll them. Preserve historical authorizations/source pins and make no IAM repair or automatic retry. [Exact offline checks](docs/task53-b1-coordinator.md).

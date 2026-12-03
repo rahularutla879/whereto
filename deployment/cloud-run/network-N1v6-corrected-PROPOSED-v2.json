@@ -1,0 +1,243 @@
+{
+  "version": "53-N1v6-corrected-PROPOSED-v2",
+  "preparedOn": "2026-12-03",
+  "executionAuthorized": false,
+  "previousAuthorizationReusable": false,
+  "previousStoppedRecord": "deployment/cloud-run/network-N1v6-stopped-before-cloud-v1.json",
+  "command": [
+    "/opt/homebrew/bin/gcloud",
+    "compute",
+    "networks",
+    "subnets",
+    "update",
+    "whereto-staging",
+    "--project=where-to-512422",
+    "--region=us-east4",
+    "--stack-type=IPV4_IPV6",
+    "--ipv6-access-type=EXTERNAL",
+    "--quiet"
+  ],
+  "evidenceDirectory": "/Users/rahularutla/Documents/whereto/backend/.local/53-N1v6-owner-caec0d0-20261203-v2",
+  "sdk": {
+    "root": "/opt/homebrew/share/google-cloud-sdk",
+    "version": "590.0.0",
+    "launcherResolved": "/opt/homebrew/share/google-cloud-sdk/bin/gcloud",
+    "files": {
+      "VERSION": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/VERSION",
+        "sha256": "213f2dbf83119706b2ddb9a281e26d4eb91fb0961ea24f9f9d0fd5af31f0d8fa"
+      },
+      "bin/gcloud": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/bin/gcloud",
+        "sha256": "7fac5c0ff7cfe0d74ea032422013eb9a2c3c65c8709a7d53b9ab18822f2d280c"
+      },
+      "lib/googlecloudsdk/api_lib/compute/client_adapter.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/client_adapter.py",
+        "sha256": "df9fb2ea1b7325c0139033d123a496d3ef2869276694d4740fe976af38dcbd5d"
+      },
+      "lib/googlecloudsdk/api_lib/compute/subnets_utils.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/api_lib/compute/subnets_utils.py",
+        "sha256": "32f10c7ace9279c759e7abf6acfb28215912916c1e3e3a90f8bb100c0758e818"
+      },
+      "lib/surface/compute/networks/subnets/update.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/surface/compute/networks/subnets/update.py",
+        "sha256": "70b460d925b607d05f547ffb1aa0fed45d2643ecec58d7d06afcbc9625961189"
+      },
+      "lib/googlecloudsdk/core/properties/sections/compute.py": {
+        "path": "/opt/homebrew/share/google-cloud-sdk/lib/googlecloudsdk/core/properties/sections/compute.py",
+        "sha256": "ccf975b870177b3ac6311b0ae4bd71d35dac676c97ba1442d5e9e53c982e6c8d"
+      }
+    }
+  },
+  "pythonExecutable": "/Users/rahularutla/Documents/whereto/backend/.venv/bin/python",
+  "pythonSHA256": "e7bdd7770f59ff7fa58d4e1074481051a462b03d4c6a6e36e07549dce546fe03",
+  "sourceSHA256": {
+    "deployment/n1v6_runner.py": "19aed436cf61863c0d6f7a5fce7eda7ea46c9f5b57cddcc277354c80f0006671",
+    "deployment/cloud-run/dual-stack-amendment-PROPOSED-v1.json": "99aab0f015109859b126b1adca7bc824afb8e970ab92b32651dc73af84d993be",
+    "deployment/cloud-run/network-N1-enrollment-complete-v1.json": "3cad4891dbf3e30f75a9bab73831d62b112591d23a29832ec4e6ae6019ccc0c8",
+    "deployment/cloud-run/network-N1v6-stopped-before-cloud-v1.json": "8f4eeea935dbf27b5d955dd3e56d50003782c5889fd4e0b65c0922554259defd"
+  },
+  "expectedProjectIAMSHA256": "5f31bf69c3f89df5c034c84d0d3cadc77a88aaad52427ec8d71398bfb928cdef",
+  "freshReadOnlyCommands": [
+    [
+      "/opt/homebrew/bin/gcloud",
+      "auth",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "projects",
+      "get-iam-policy",
+      "where-to-512422",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "networks",
+      "describe",
+      "whereto-staging",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "networks",
+      "subnets",
+      "describe",
+      "whereto-staging",
+      "--region=us-east4",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "networks",
+      "subnets",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "routes",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "firewall-rules",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "routers",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "addresses",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "instances",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "forwarding-rules",
+      "list",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "run",
+      "services",
+      "list",
+      "--region=us-east4",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "project-info",
+      "describe",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "compute",
+      "regions",
+      "describe",
+      "us-east4",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "resource-manager",
+      "org-policies",
+      "describe",
+      "compute.disableAllIpv6",
+      "--effective",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ],
+    [
+      "/opt/homebrew/bin/gcloud",
+      "resource-manager",
+      "org-policies",
+      "describe",
+      "compute.disableVpcExternalIpv6",
+      "--effective",
+      "--project=where-to-512422",
+      "--format=json",
+      "--quiet"
+    ]
+  ],
+  "maximumUpdateInvocations": 1,
+  "SDKRequestRetries": 0,
+  "automaticRetryOrRepair": false,
+  "preserve": [
+    "10.92.0.0/26",
+    "Private Google Access",
+    "existing routes/firewalls/IAM and other resources",
+    "consumed N1/N1v6-v1 history"
+  ],
+  "allowedChanges": [
+    "existing subnet IPV4_IPV6 and EXTERNAL access",
+    "Google-assigned global /64 and associated automatic IPv6 routes"
+  ],
+  "notIncluded": [
+    "N1 replay",
+    "N2",
+    "service-agent IPv6 IAM",
+    "database or Redis creation",
+    "secrets",
+    "B1",
+    "provider calls",
+    "financial grants",
+    "paid resources"
+  ],
+  "freshOwnerApprovalRequired": "Exact runner SHA256 and this scope file SHA256; at execution pass --approved-scope-sha256 only after new owner approval",
+  "priceReference": "https://cloud.google.com/vpc/network-pricing; no new pricing query performed during offline correction"
+}

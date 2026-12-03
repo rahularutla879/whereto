@@ -1,0 +1,105 @@
+{
+  "version": "53-N1v6-updated-verification-stopped-v2",
+  "date": "2026-12-03",
+  "recordedAtUTC": "2026-12-03T18:29:18.210183+00:00",
+  "project": "where-to-512422",
+  "region": "us-east4",
+  "subnet": "whereto-staging",
+  "result": "UPDATE_SUCCEEDED_ONCE_VERIFICATION_STOPPED",
+  "N1v6FullyVerified": false,
+  "approvedRunnerSHA256": "19aed436cf61863c0d6f7a5fce7eda7ea46c9f5b57cddcc277354c80f0006671",
+  "approvedScopeSHA256": "ebfefd02855209d636bba78be1311ac742b1f9123e851e71baa0ab63ca280709",
+  "approvedSDKAndSourceHashesUnchanged": true,
+  "workingTreeCheckedBeforeCloud": true,
+  "workingTreeEvidenceFile": "backend/.local/n1v6-v2-before-cloud-source-check.json",
+  "workingTreeEvidenceSHA256": "ec2b77a1c72898e4788acd1eb8c6ee800852fe1ff6d4cbb7a0083e5ac0b148dd",
+  "freshPreflight": {
+    "readOnlyCommands": 16,
+    "allExitsZero": true,
+    "allChecksPassed": true
+  },
+  "amendment": {
+    "invocations": 1,
+    "exit": 0,
+    "exclusiveIntentConsumed": true,
+    "previousAuthorizationReused": false,
+    "automaticRetries": 0,
+    "repairs": 0,
+    "completedAtUTC": "2026-12-03T18:27:55.355771+00:00"
+  },
+  "independentReadback": {
+    "readOnlyCommands": 16,
+    "allExitsZero": true,
+    "subnetDescribeMatchesSeparateInventory": true,
+    "stackType": "IPV4_IPV6",
+    "ipv6AccessType": "EXTERNAL",
+    "externalIpv6Prefix": "2600:1900:4090:b9f::/64",
+    "globalIPv6Slash64ValidatedLocally": true,
+    "ipv4Range": "10.92.0.0/26",
+    "privateGoogleAccess": true
+  },
+  "verificationStop": {
+    "phase": "verify",
+    "reason": "unexpected subnet field change",
+    "unadmittedField": {
+      "name": "ipv6GceEndpoint",
+      "before": null,
+      "after": "VM_AND_FR"
+    },
+    "additionalCapturedMismatchNotRetried": {
+      "field": "automatic IPv6 subnet-route priority",
+      "observed": 0,
+      "runnerExpected": 1000
+    },
+    "noFurtherCloudRequestsAfterStop": true,
+    "runnerOrChecksModifiedAfterFailure": false
+  },
+  "capturedSnapshotPreservation": {
+    "iam": true,
+    "network": true,
+    "firewalls": true,
+    "routers": true,
+    "addresses": true,
+    "instances": true,
+    "forwarding-rules": true,
+    "run": true,
+    "policy-ipv6": true,
+    "policy-external": true,
+    "project-quota": true,
+    "region-quota": true,
+    "otherSubnetsUnchanged": true,
+    "existingRoutesUnchanged": true,
+    "ipv4AndPrivateGoogleAccessUnchanged": true
+  },
+  "capturedAddedRoutes": [
+    {
+      "destination": "::/0",
+      "priority": 1000,
+      "nextHopKind": "gateway"
+    },
+    {
+      "destination": "2600:1900:4090:b9f::/64",
+      "priority": 0,
+      "nextHopKind": "network"
+    }
+  ],
+  "preservationEvidenceLimit": "Local comparisons of the already captured before/after metadata, not a rerun or final acceptance of the failed validator.",
+  "privateEvidenceDirectoryRelative": "backend/.local/53-N1v6-owner-caec0d0-20261203-v2",
+  "privateDirectoryMode": "0700",
+  "privateFilesMode": "0600",
+  "evidenceFilesIndexed": 139,
+  "evidenceIndexSHA256": "826bce811173cbbe192cf0343a4cdae9ec23c5b625e26f7deb2dafcfe6338a43",
+  "excludedOperationsExecuted": {
+    "N1Replay": 0,
+    "N2": 0,
+    "serviceAgentIAM": 0,
+    "databaseOrRedisCreation": 0,
+    "secrets": 0,
+    "B1": 0,
+    "providers": 0,
+    "financialGrants": 0,
+    "RunDeployment": 0
+  },
+  "pricing": "Official reviewed pricing lists no external IPv6 subnet range charge; no posted invoice verification or billable resource creation claimed.",
+  "stop": "Authorization consumed for the one successful update. Do not rerun amendment. No automatic repair, validator relaxation, further live verification or continuation. Any follow-up is a separate owner decision."
+}

@@ -1,0 +1,111 @@
+{
+  "version": "53-N1v6-verification-complete-v3",
+  "reviewDate": "2026-12-03",
+  "result": "VERIFIED_FROM_PRESERVED_POINT_IN_TIME_EVIDENCE",
+  "N1v6CompleteForCapturedAmendment": true,
+  "verifiedFromCapturedEvidence": true,
+  "externalIpv6Prefix": "2600:1900:4090:b9f::/64",
+  "onlyChangedCategories": [
+    "routes",
+    "subnet",
+    "subnets"
+  ],
+  "onlyChangedSubnetFields": [
+    "externalIpv6Prefix",
+    "fingerprint",
+    "ipv6AccessType",
+    "ipv6GceEndpoint",
+    "stackType"
+  ],
+  "existingSubnetRoutesAtPriority0": 43,
+  "preservedSubnetCount": 43,
+  "otherSubnetsUnchanged": 42,
+  "existingRoutesUnchanged": 45,
+  "addedRoutes": {
+    "subnetPriority": 0,
+    "defaultPriority": 1000
+  },
+  "allOtherCapturedCategoriesUnchanged": [
+    "addresses",
+    "auth",
+    "firewalls",
+    "forwarding-rules",
+    "iam",
+    "instances",
+    "network",
+    "policy-external",
+    "policy-ipv6",
+    "project-quota",
+    "region-quota",
+    "routers",
+    "run"
+  ],
+  "currentCloudStateOrConnectivityVerified": false,
+  "amendmentMustNeverBeRepeated": true,
+  "evidenceFilesHashVerified": 139,
+  "updateInvocations": 1,
+  "newCloudOperations": 0,
+  "afterCaptureUTC": "2026-12-03T18:28:16.231473+00:00",
+  "validatorFile": "deployment/n1v6_evidence_v3.py",
+  "validatorSHA256": "12e85f696ef74df84f5a302325bede464b6d594cb1c6858c38a58a4a14cef6bd",
+  "bindingFile": "deployment/cloud-run/network-N1v6-evidence-bindings-v3.json",
+  "bindingSHA256": "33bd0c274d072a824d1e942e799706e33563310903d3c0f3e2fb63358fe0c418",
+  "testFile": "deployment/test_n1v6_evidence_v3.py",
+  "testSHA256": "26f3686a3413e736bf59d919f92882f98301344a7a79fdcfb260a6e652d5d5ef",
+  "tests": {
+    "command": "backend/.venv/bin/python -B -m unittest deployment.test_n1v6_evidence_v3 deployment.test_n1v6_runner -v",
+    "run": 69,
+    "newCapturedEvidenceCases": 34,
+    "unchangedRunnerCases": 35,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.913
+  },
+  "externalProcessOrNetworkAuditEvents": [],
+  "liveCloudRequestsThisReview": 0,
+  "resourceChangesThisReview": 0,
+  "originalRunnerScopeStoppedRecordsAnd139CapturedFilesPreserved": true,
+  "originalStoppedEvidenceSupersededNotRewritten": "deployment/cloud-run/network-N1v6-updated-verification-stopped-v2.json",
+  "officialSources": [
+    {
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/subnetworks/get",
+      "supports": "ipv6GceEndpoint is output-only; VM_AND_FR indicates a range from Google IP Pool directly; fingerprint is an optimistic-locking resource hash"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vpc/docs/routes",
+      "supports": "Subnet routes are generated for IPv6 ranges; subnet routing precedes custom routes; an external IPv6 subnet produces a system ::/0 default route"
+    },
+    {
+      "url": "https://docs.cloud.google.com/compute/docs/reference/rest/v1/routes",
+      "supports": "Route priorities permit0 through65535; default is1000; network/gateway next-hop meanings"
+    },
+    {
+      "url": "https://docs.cloud.google.com/vpc/docs/using-routes",
+      "supports": "Subnet routes are system-managed; route API/CLI visibility limitations"
+    }
+  ],
+  "priorityEvidenceBoundary": "Current English docs specify subnet-first precedence, not a universal numeric subnet priority guarantee. The exact0 value is corroborated by this captured automatic route and all43 preexisting subnet routes; validator admits only0 for this subnet route and1000 for the distinct default route. This is a documented-semantics inference plus pinned observed metadata, not an assertion that the API default1000 applies to subnet routes.",
+  "additionalLiveVerificationNeededToCloseCapturedAmendment": false,
+  "notEstablished": [
+    "Current cloud state after capture",
+    "Cloud Run IPv6 service-agent IAM",
+    "N2/NAT/Redis enrollment",
+    "Supabase reachability or application/runtime readiness",
+    "Posted invoice or financial authority"
+  ],
+  "remainingApprovalBoundary": "Never rerun amendment. Return to separately reviewed private-demo prerequisites; independent witness/financial and B1 gates unchanged.",
+  "privateAcceptanceDirectoryRelative": "backend/.local/n1v6-evidence-review-v3-final-20261203",
+  "handbook": {
+    "reviewed": [
+      14,
+      15,
+      18
+    ],
+    "updated": [
+      15,
+      18
+    ],
+    "chapterStructurePreserved": 20
+  }
+}

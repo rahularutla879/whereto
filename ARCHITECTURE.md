@@ -1,3 +1,11 @@
+## N1v6 forensic validation — no executor or runner change
+
+`deployment.n1v6_evidence_v3` validates the immutable captured amendment separately from the stopped runner. It verifies the139-file index, individual outputs, full before/after categories and exact documented endpoint/routing delta; it cannot invoke cloud commands or resume consumed execution. The v3 result closes only the captured checkpoint, leaving deployment/financial authority unchanged. [Evidence and limits](docs/task53-n1v6-evidence-review.md).
+
+## N1v6 operator runner — offline by default
+
+`deployment.n1v6_runner` verifies the actual resolved SDK590launcher/root, observed source layout/version/hashes and the exact separately approved scope before any cloud subprocess. Offline mode renders only; live preflight/amend/verify are distinct phases with exclusive evidence/intents and no retries after failure/uncertainty. It can invoke only the existing one-subnet update and fixed read-only inventory, with no IAM/N2 or runtime/compiler/source-cohort changes. The old stopped attempt remains immutable. [Offline acceptance and fresh authorization](docs/task53-n1v6-corrected-runner.md).
+
 ## Once-only B1 operator coordinator — outside application runtime
 
 `deployment.b1_coordinator` joins the unchanged stream/GCS/baseline helpers through finite command adapters in `b1_coordinator_io` and a capped public-only encryption child. A source/tool/recipient/writer-bound private manifest is required. Export permanently claims intent before source/cloud work, then stops for a separately claimed owner foreground decryption; fresh recovery has no source credentials and restores only to a new Unix-socket PG17 cluster. All four ciphertext hashes/generations are bound by a separately trusted receipt; verified off-project delivery gates acceptance. No runtime/image/source-cohort/dependency or cloud-resource change. [Offline proof and remaining real enrollment](docs/task53-b1-coordinator.md).
